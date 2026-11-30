@@ -41,6 +41,9 @@ h1{font-size:22px;font-weight:600;margin:0;letter-spacing:-0.01em}
 .fresh{font-size:12px;color:var(--soft)}
 .stage{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:stretch;min-height:0}
 .globe{position:relative;min-height:360px;display:flex;align-items:center;justify-content:center;min-width:0}
+.ball{position:relative}
+#gl{position:absolute;left:0;top:0;pointer-events:none}
+#c{position:relative}
 canvas{display:block;touch-action:none;cursor:grab}
 canvas.drag{cursor:grabbing}
 .hint{position:absolute;left:0;bottom:0;font-size:12px;color:var(--soft)}
@@ -49,7 +52,7 @@ canvas.drag{cursor:grabbing}
 .card h2{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:0;padding:10px 14px;border-bottom:1px solid var(--line);color:var(--lilac);display:flex;justify-content:space-between;gap:8px}
 .card h2 span{color:var(--soft);font-weight:500;text-transform:none;letter-spacing:0}
 .inview{flex:1;display:flex;flex-direction:column;min-height:160px}
-.rows{overflow-y:auto;flex:1;max-height:calc(100vh - 300px);min-height:140px}
+.rows{overflow-y:auto;flex:1;max-height:calc(100vh - 215px);min-height:140px}
 .row{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;font-family:var(--font);background:none;border:none;border-bottom:1px solid var(--line);padding:9px 14px;color:var(--white);cursor:pointer;font-size:13px}
 .row:last-child{border-bottom:none}
 .row:hover,.row.sel{background:rgba(70,92,238,.35)}
@@ -91,7 +94,7 @@ footer{font-size:12px;color:var(--soft)}
 
   <div class="stage">
     <div class="globe" id="globe">
-      <canvas id="c" tabindex="0" aria-label="Rotating globe of tracked events. Drag to turn it. The list beside it names the events in view."></canvas>
+      <div class="ball" id="ball"><canvas id="gl" aria-hidden="true"></canvas><canvas id="c" tabindex="0" aria-label="Rotating globe of tracked events. Drag to turn it. The list beside it names the events in view."></canvas></div>
       <div class="hint">Drag to turn the globe. Select a hotspot for details.</div>
     </div>
     <aside class="rail">
@@ -110,10 +113,11 @@ footer{font-size:12px;color:var(--soft)}
       </div>
     </aside>
   </div>
-  <footer>Severity is an editorial assessment, not an official rating. Not a substitute for government travel advice. Working draft built on the Didomi Design System.</footer>
+  <footer>Severity is an editorial assessment, not an official rating. Not a substitute for government travel advice. Working draft built on the Didomi Design System. Earth imagery: NASA Blue Marble, via the open-source three-globe project.</footer>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script>
 (function(){
@@ -135,12 +139,39 @@ footer{font-size:12px;color:var(--soft)}
   var SPEED=7;            /* degrees per second: one turn in about 50 seconds */
   var LIMB=1.42;          /* radians from centre at which a hotspot counts as in view */
 
+  /* ---------- satellite globe (WebGL), with the line-drawn globe as fallback ---------- */
+  var gl=null;
+  (function(){
+    if(!window.THREE) return;
+    try{
+      var renderer=new THREE.WebGLRenderer({canvas:$("gl"),antialias:true,alpha:true});
+      renderer.outputEncoding=THREE.sRGBEncoding;
+      var scene=new THREE.Scene(), cam=new THREE.OrthographicCamera(-1,1,1,-1,0.1,10); cam.position.z=5;
+      scene.add(new THREE.AmbientLight(0xffffff,0.62));
+      var sun=new THREE.DirectionalLight(0xffffff,0.75); sun.position.set(-1.2,0.9,1.6); scene.add(sun);
+      var loader=new THREE.TextureLoader(), state={renderer:renderer,scene:scene,cam:cam,ready:false,earth:null,clouds:null};
+      loader.load("img/earth.jpg",function(tex){
+        tex.encoding=THREE.sRGBEncoding; tex.anisotropy=renderer.capabilities.getMaxAnisotropy();
+        state.earth=new THREE.Mesh(new THREE.SphereGeometry(1,96,64),new THREE.MeshLambertMaterial({map:tex}));
+        scene.add(state.earth); state.ready=true;
+        loader.load("img/clouds.jpg",function(a){
+          state.clouds=new THREE.Mesh(new THREE.SphereGeometry(1.012,96,64),new THREE.MeshLambertMaterial({color:0xffffff,alphaMap:a,transparent:true,opacity:0.8,depthWrite:false}));
+          scene.add(state.clouds);
+        });
+      });
+      gl=state;
+    }catch(err){gl=null;}
+  })();
+
   function fit(){
     var w=wrap.clientWidth, h=Math.max(360,Math.min(window.innerHeight-170,w));
     size=Math.max(280,Math.min(w,h)); dpr=Math.min(2,window.devicePixelRatio||1);
     canvas.width=Math.round(size*dpr); canvas.height=Math.round(size*dpr);
     canvas.style.width=size+"px"; canvas.style.height=size+"px";
     proj.translate([size/2,size/2]).scale(size/2-14);
+    $("ball").style.width=size+"px"; $("ball").style.height=size+"px";
+    if(gl){ gl.renderer.setPixelRatio(dpr); gl.renderer.setSize(size,size,true);
+      var half=(size/2)/(size/2-14); gl.cam.left=-half; gl.cam.right=half; gl.cam.top=half; gl.cam.bottom=-half; gl.cam.updateProjectionMatrix(); }
   }
   window.addEventListener("resize",fit); fit();
 
@@ -153,10 +184,18 @@ footer{font-size:12px;color:var(--soft)}
     proj.rotate(rot);
     var centre=[-rot[0],-rot[1]], r=proj.scale(), cx=size/2, cy=size/2;
     ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,size,size);
-    ctx.beginPath(); ctx.arc(cx,cy,r,0,6.2832); ctx.fillStyle="#202544"; ctx.fill();
-    ctx.beginPath(); path(grat); ctx.strokeStyle="rgba(255,255,255,.08)"; ctx.lineWidth=.6; ctx.stroke();
-    if(land){ ctx.beginPath(); path(land); ctx.fillStyle="rgba(146,173,255,.30)"; ctx.fill(); ctx.strokeStyle="rgba(255,255,255,.28)"; ctx.lineWidth=.5; ctx.stroke(); }
-    ctx.beginPath(); ctx.arc(cx,cy,r,0,6.2832); ctx.strokeStyle="rgba(255,255,255,.45)"; ctx.lineWidth=1; ctx.stroke();
+    if(gl&&gl.ready){
+      var ry=-Math.PI/2+rot[0]*Math.PI/180, rx=-rot[1]*Math.PI/180;
+      gl.earth.rotation.set(rx,ry,0);
+      if(gl.clouds) gl.clouds.rotation.set(rx,ry+(reduced?0:now/1000*0.006),0);
+      gl.renderer.render(gl.scene,gl.cam);
+      ctx.beginPath(); ctx.arc(cx,cy,r+1.5,0,6.2832); ctx.strokeStyle="rgba(146,173,255,.55)"; ctx.lineWidth=3; ctx.stroke();
+    } else {
+      ctx.beginPath(); ctx.arc(cx,cy,r,0,6.2832); ctx.fillStyle="#202544"; ctx.fill();
+      ctx.beginPath(); path(grat); ctx.strokeStyle="rgba(255,255,255,.08)"; ctx.lineWidth=.6; ctx.stroke();
+      if(land){ ctx.beginPath(); path(land); ctx.fillStyle="rgba(146,173,255,.30)"; ctx.fill(); ctx.strokeStyle="rgba(255,255,255,.28)"; ctx.lineWidth=.5; ctx.stroke(); }
+      ctx.beginPath(); ctx.arc(cx,cy,r,0,6.2832); ctx.strokeStyle="rgba(255,255,255,.45)"; ctx.lineWidth=1; ctx.stroke();
+    }
 
     var vis=[];
     events.forEach(function(e){
@@ -177,7 +216,7 @@ footer{font-size:12px;color:var(--soft)}
         var ph=((now/1000)+e.seed)%2/2; ctx.beginPath(); ctx.arc(e.x,e.y,base+14*ph,0,6.2832); ctx.strokeStyle=COL[3]; ctx.globalAlpha=(1-ph)*.6; ctx.lineWidth=1.4; ctx.stroke();
       }
       ctx.globalAlpha=1; ctx.beginPath(); ctx.arc(e.x,e.y,base,0,6.2832); ctx.fillStyle=COL[s]; ctx.fill();
-      ctx.lineWidth=e.id===selId?3:1; ctx.strokeStyle=e.id===selId?"#FFFFFF":"#04092D"; ctx.stroke();
+      ctx.lineWidth=e.id===selId?3.5:1.5; ctx.strokeStyle="#FFFFFF"; ctx.stroke();
       e.r=base;
     });
 
