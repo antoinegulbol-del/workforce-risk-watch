@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workforce Risk Watch Globe</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#04092D">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: the turning globe is the page. Dark navy stage, globe centred, a side rail listing what is in view right now.
+   Didomi Design System, dark theme only by choice (white lines on dark). No gradients. */
+:root{
+  color-scheme: dark;
+  --navy:#04092D;
+  --ink:#202544;
+  --white:#FFFFFF;
+  --soft:rgba(255,255,255,.66);
+  --line:rgba(255,255,255,.16);
+  --lilac:#92ADFF;
+  --accent:#465CEE;
+  --sev3:#ED4D43;
+  --sev2:#F2BE00;
+  --sev1:#08D8A6;
+  --font:"Montserrat", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--navy);color:var(--white);font-family:var(--font);font-weight:400;font-size:14px;line-height:1.5}
+.app{min-height:100%;display:flex;flex-direction:column;padding:16px 20px 20px;gap:12px;max-width:1400px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px}
+h1{font-size:22px;font-weight:600;margin:0;letter-spacing:-0.01em}
+.sub{margin:2px 0 0;color:var(--soft);font-size:13px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tag{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid var(--white);color:var(--white)}
+.btn{font-family:var(--font);font-size:12px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--lilac);background:transparent;color:var(--lilac);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:var(--white)}
+.btn:focus-visible,.row:focus-visible,canvas:focus-visible{outline:2px solid var(--lilac);outline-offset:2px}
+.fresh{font-size:12px;color:var(--soft)}
+.stage{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:stretch;min-height:0}
+.globe{position:relative;min-height:360px;display:flex;align-items:center;justify-content:center;min-width:0}
+canvas{display:block;touch-action:none;cursor:grab}
+canvas.drag{cursor:grabbing}
+.hint{position:absolute;left:0;bottom:0;font-size:12px;color:var(--soft)}
+.rail{display:flex;flex-direction:column;gap:12px;min-width:0;min-height:0}
+.card{background:var(--ink);border:1px solid var(--line);border-radius:10px;min-width:0}
+.card h2{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:0;padding:10px 14px;border-bottom:1px solid var(--line);color:var(--lilac);display:flex;justify-content:space-between;gap:8px}
+.card h2 span{color:var(--soft);font-weight:500;text-transform:none;letter-spacing:0}
+.inview{flex:1;display:flex;flex-direction:column;min-height:160px}
+.rows{overflow-y:auto;flex:1;max-height:calc(100vh - 300px);min-height:140px}
+.row{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;font-family:var(--font);background:none;border:none;border-bottom:1px solid var(--line);padding:9px 14px;color:var(--white);cursor:pointer;font-size:13px}
+.row:last-child{border-bottom:none}
+.row:hover,.row.sel{background:rgba(70,92,238,.35)}
+.row b{font-weight:600;display:block;overflow-wrap:anywhere}
+.row small{color:var(--soft);font-size:11px}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;margin-top:5px}
+.dot.s3{background:var(--sev3)}.dot.s2{background:var(--sev2)}.dot.s1{background:var(--sev1)}
+.empty{padding:16px 14px;color:var(--soft);font-size:13px}
+.detail{padding:12px 14px;font-size:13px}
+.detail .t{font-weight:600;font-size:15px;margin:0 0 2px;overflow-wrap:anywhere}
+.detail .m{color:var(--soft);font-size:12px;margin:0 0 8px}
+.detail p{margin:0 0 8px}
+.detail .k{display:block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--lilac)}
+.detail a{color:var(--lilac);font-weight:500;overflow-wrap:anywhere}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--soft)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend .dot{margin-top:0}
+footer{font-size:12px;color:var(--soft)}
+@media (max-width:900px){
+  .stage{grid-template-columns:minmax(0,1fr)}
+  .rows{max-height:none}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div>
+      <h1>Workforce Risk Watch</h1>
+      <p class="sub">Hotspots appear as each part of the world turns into view.</p>
+    </div>
+    <div class="bar">
+      <span class="fresh" id="fresh">Loading events…</span>
+      <button class="btn" id="toggle" type="button" aria-pressed="false">Pause</button>
+      <a class="btn" href="./">List and map view</a>
+      <span class="tag">Working draft</span>
+    </div>
+  </header>
+
+  <div class="stage">
+    <div class="globe" id="globe">
+      <canvas id="c" tabindex="0" aria-label="Rotating globe of tracked events. Drag to turn it. The list beside it names the events in view."></canvas>
+      <div class="hint">Drag to turn the globe. Select a hotspot for details.</div>
+    </div>
+    <aside class="rail">
+      <div class="card" id="detail-card" hidden>
+        <h2>Selected event</h2>
+        <div class="detail" id="detail"></div>
+      </div>
+      <div class="card inview">
+        <h2>In view now <span id="count"></span></h2>
+        <div class="rows" id="rows"><div class="empty">Loading events…</div></div>
+      </div>
+      <div class="legend">
+        <span><i class="dot s3"></i>Severe</span>
+        <span><i class="dot s2"></i>Elevated</span>
+        <span><i class="dot s1"></i>Monitor</span>
+      </div>
+    </aside>
+  </div>
+  <footer>Severity is an editorial assessment, not an official rating. Not a substitute for government travel advice. Working draft built on the Didomi Design System.</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var COL={3:"#ED4D43",2:"#F2BE00",1:"#08D8A6"};
+  var SEV={3:"Severe",2:"Elevated",1:"Monitor"};
+  var CAT={conflict:"Armed conflict",unrest:"Civil unrest",earthquake:"Earthquake",storm:"Storm",flood:"Flood",wildfire:"Wildfire",health:"Health",other:"Other"};
+  var $=function(id){return document.getElementById(id);};
+  function el(t,c,x){var e=document.createElement(t); if(c) e.className=c; if(x!=null) e.textContent=x; return e;}
+  function str(v){return v==null?"":String(v);}
+  function sevOf(e){var s=Number(e.severity); return (s===3||s===2)?s:1;}
+
+  var canvas=$("c"), ctx=canvas.getContext("2d"), wrap=$("globe");
+  var proj=d3.geoOrthographic().clipAngle(90).precision(0.4), path=d3.geoPath(proj,ctx);
+  var grat=d3.geoGraticule10(), land=null, events=[];
+  var rot=[-10,-18], size=400, dpr=1;
+  var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var playing=!reduced, dragging=false, selId=null, flight=null, lastKey="";
+  var SPEED=7;            /* degrees per second: one turn in about 50 seconds */
+  var LIMB=1.42;          /* radians from centre at which a hotspot counts as in view */
+
+  function fit(){
+    var w=wrap.clientWidth, h=Math.max(360,Math.min(window.innerHeight-170,w));
+    size=Math.max(280,Math.min(w,h)); dpr=Math.min(2,window.devicePixelRatio||1);
+    canvas.width=Math.round(size*dpr); canvas.height=Math.round(size*dpr);
+    canvas.style.width=size+"px"; canvas.style.height=size+"px";
+    proj.translate([size/2,size/2]).scale(size/2-14);
+  }
+  window.addEventListener("resize",fit); fit();
+
+  function setPlaying(p){playing=p; var b=$("toggle"); b.textContent=p?"Pause":"Play"; b.setAttribute("aria-pressed",p?"false":"true");}
+  $("toggle").addEventListener("click",function(){flight=null; setPlaying(!playing);});
+  setPlaying(playing);
+
+  /* ---------- drawing ---------- */
+  function draw(now){
+    proj.rotate(rot);
+    var centre=[-rot[0],-rot[1]], r=proj.scale(), cx=size/2, cy=size/2;
+    ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,size,size);
+    ctx.beginPath(); ctx.arc(cx,cy,r,0,6.2832); ctx.fillStyle="#202544"; ctx.fill();
+    ctx.beginPath(); path(grat); ctx.strokeStyle="rgba(255,255,255,.08)"; ctx.lineWidth=.6; ctx.stroke();
+    if(land){ ctx.beginPath(); path(land); ctx.fillStyle="rgba(146,173,255,.30)"; ctx.fill(); ctx.strokeStyle="rgba(255,255,255,.28)"; ctx.lineWidth=.5; ctx.stroke(); }
+    ctx.beginPath(); ctx.arc(cx,cy,r,0,6.2832); ctx.strokeStyle="rgba(255,255,255,.45)"; ctx.lineWidth=1; ctx.stroke();
+
+    var vis=[];
+    events.forEach(function(e){
+      var d=d3.geoDistance(e.p,centre), v=d<LIMB;
+      if(v&&!e.vis) e.t0=now;
+      e.vis=v; e.d=d;
+      if(v){var xy=proj(e.p); e.x=xy[0]; e.y=xy[1]; vis.push(e);}
+    });
+    vis.sort(function(a,b){return sevOf(a)-sevOf(b);});
+    vis.forEach(function(e){
+      var s=sevOf(e), age=(now-e.t0)/1000, pop=reduced?1:Math.min(1,age/0.5), ease=1-Math.pow(1-pop,3);
+      var edge=Math.max(.35,Math.cos(e.d)), base=(3.5+s*1.6)*ease*(0.6+0.4*edge);
+      ctx.globalAlpha=1;
+      if(!reduced&&age<1.2){ /* arrival ring */
+        var k=age/1.2; ctx.beginPath(); ctx.arc(e.x,e.y,base+26*k,0,6.2832); ctx.strokeStyle=COL[s]; ctx.globalAlpha=(1-k)*.9; ctx.lineWidth=2; ctx.stroke();
+      }
+      if(s===3&&!reduced){ /* steady pulse for severe events */
+        var ph=((now/1000)+e.seed)%2/2; ctx.beginPath(); ctx.arc(e.x,e.y,base+14*ph,0,6.2832); ctx.strokeStyle=COL[3]; ctx.globalAlpha=(1-ph)*.6; ctx.lineWidth=1.4; ctx.stroke();
+      }
+      ctx.globalAlpha=1; ctx.beginPath(); ctx.arc(e.x,e.y,base,0,6.2832); ctx.fillStyle=COL[s]; ctx.fill();
+      ctx.lineWidth=e.id===selId?3:1; ctx.strokeStyle=e.id===selId?"#FFFFFF":"#04092D"; ctx.stroke();
+      e.r=base;
+    });
+
+    /* labels for the events closest to the centre of view */
+    var lab=vis.filter(function(e){return e.d<0.75||e.id===selId;}).sort(function(a,b){return (b.id===selId)-(a.id===selId)||sevOf(b)-sevOf(a)||a.d-b.d;});
+    var placed=[]; ctx.font="500 12px Montserrat, Arial, sans-serif"; ctx.textBaseline="middle";
+    lab.forEach(function(e){
+      if(placed.length>=5) return;
+      for(var i=0;i<placed.length;i++){ if(Math.abs(placed[i].y-e.y)<18&&Math.abs(placed[i].x-e.x)<200) return; }
+      var t=str(e.title); if(t.length>38) t=t.slice(0,36)+"…";
+      var w=ctx.measureText(t).width, right=e.x+e.r+8+w<size-4, tx=right?e.x+e.r+8:e.x-e.r-8-w;
+      var a=e.id===selId?1:Math.max(0,Math.min(1,(0.8-e.d)/0.25));
+      ctx.globalAlpha=a*.85; ctx.fillStyle="#04092D"; ctx.fillRect(tx-5,e.y-10,w+10,20);
+      ctx.globalAlpha=a; ctx.fillStyle="#FFFFFF"; ctx.fillText(t,tx,e.y+1);
+      placed.push(e);
+    });
+    ctx.globalAlpha=1;
+
+    var key=vis.map(function(e){return e.id;}).sort().join("|")+"#"+selId;
+    if(key!==lastKey){lastKey=key; listInView(vis);}
+  }
+
+  function listInView(vis){
+    var rows=$("rows"); rows.textContent="";
+    var sorted=vis.slice().sort(function(a,b){return sevOf(b)-sevOf(a)||str(a.title).localeCompare(str(b.title));});
+    $("count").textContent=sorted.length+" of "+events.length;
+    if(!sorted.length){rows.appendChild(el("div","empty",events.length?"No tracked events on this side of the globe.":"No events loaded.")); return;}
+    sorted.forEach(function(e){
+      var b=el("button","row"+(e.id===selId?" sel":"")); b.type="button";
+      b.appendChild(el("i","dot s"+sevOf(e)));
+      var t=el("span"); t.appendChild(el("b",null,str(e.title))); t.appendChild(el("small",null,SEV[sevOf(e)]+" · "+(CAT[e.category]||"Other")+" · "+str(e.country)));
+      b.appendChild(t);
+      b.addEventListener("click",function(){select(e,true);});
+      rows.appendChild(b);
+    });
+  }
+
+  function select(e,fly){
+    selId=e?e.id:null; lastKey="";
+    var card=$("detail-card"), d=$("detail"); d.textContent="";
+    if(!e){card.hidden=true; return;}
+    card.hidden=false;
+    d.appendChild(el("p","t",str(e.title)));
+    d.appendChild(el("p","m",SEV[sevOf(e)]+" · "+(CAT[e.category]||"Other")+" · "+[e.place,e.country].map(str).filter(Boolean).join(", ")));
+    if(e.summary){var p=el("p"); p.appendChild(el("span","k","What is happening")); p.appendChild(document.createTextNode(str(e.summary))); d.appendChild(p);}
+    if(e.advice){var q=el("p"); q.appendChild(el("span","k","What it means for our people")); q.appendChild(document.createTextNode(str(e.advice))); d.appendChild(q);}
+    var u=str(e.source_url);
+    if(e.source||u){var s=el("p"); s.appendChild(el("span","k","Source"+(e.updated?", updated "+str(e.updated):"")));
+      if(u.indexOf("https://")===0){var a=el("a",null,str(e.source)||u); a.href=u; a.target="_blank"; a.rel="noopener noreferrer"; s.appendChild(a);} else s.appendChild(document.createTextNode(str(e.source)));
+      d.appendChild(s);}
+    setPlaying(false);
+    if(fly){ var to=[-e.p[0],Math.max(-55,Math.min(55,-e.p[1]))];
+      if(reduced){rot=to;} else {flight={i:d3.interpolate(rot,[rot[0]+((to[0]-rot[0]+540)%360-180),to[1]]),t0:performance.now(),dur:900};} }
+  }
+
+  /* ---------- pointer ---------- */
+  var down=null;
+  canvas.addEventListener("pointerdown",function(ev){canvas.setPointerCapture(ev.pointerId); down={x:ev.clientX,y:ev.clientY,rot:rot.slice(),moved:false}; dragging=true; flight=null; canvas.classList.add("drag");});
+  canvas.addEventListener("pointermove",function(ev){
+    if(!down) return; var dx=ev.clientX-down.x, dy=ev.clientY-down.y;
+    if(Math.abs(dx)+Math.abs(dy)>5) down.moved=true;
+    var k=90/proj.scale(); rot=[down.rot[0]+dx*k, Math.max(-70,Math.min(70,down.rot[1]-dy*k))];
+  });
+  function up(ev){
+    if(!down) return; var was=down; down=null; dragging=false; canvas.classList.remove("drag");
+    if(!was.moved){
+      var b=canvas.getBoundingClientRect(), x=ev.clientX-b.left, y=ev.clientY-b.top, best=null, bd=18;
+      events.forEach(function(e){ if(!e.vis) return; var d=Math.hypot(e.x-x,e.y-y)-(e.r||0); if(d<bd){bd=d;best=e;} });
+      if(best) select(best,false); else if(selId){select(null); }
+    }
+  }
+  canvas.addEventListener("pointerup",up); canvas.addEventListener("pointercancel",function(){down=null;dragging=false;canvas.classList.remove("drag");});
+  canvas.addEventListener("keydown",function(ev){
+    if(ev.key==="ArrowLeft"){rot=[rot[0]+10,rot[1]];ev.preventDefault();}
+    else if(ev.key==="ArrowRight"){rot=[rot[0]-10,rot[1]];ev.preventDefault();}
+    else if(ev.key==="ArrowUp"){rot=[rot[0],Math.max(-70,rot[1]-8)];ev.preventDefault();}
+    else if(ev.key==="ArrowDown"){rot=[rot[0],Math.min(70,rot[1]+8)];ev.preventDefault();}
+    else if(ev.key===" "){setPlaying(!playing);ev.preventDefault();}
+  });
+
+  /* ---------- loop ---------- */
+  var prev=performance.now();
+  function tick(now){
+    var dt=Math.min(.1,(now-prev)/1000); prev=now;
+    if(flight){var k=Math.min(1,(now-flight.t0)/flight.dur); rot=flight.i(d3.easeCubicInOut(k)); if(k>=1) flight=null;}
+    else if(playing&&!dragging&&!document.hidden){rot=[rot[0]+SPEED*dt,rot[1]];}
+    draw(now); requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+
+  /* ---------- data ---------- */
+  fetch("world.json").then(function(r){return r.json();}).then(function(w){land=topojson.feature(w,w.objects.countries);}).catch(function(){});
+  function load(){
+    fetch("data/events.json",{cache:"no-store"}).then(function(r){if(!r.ok) throw new Error(r.status); return r.json();}).then(function(j){
+      var old={}; events.forEach(function(e){old[e.id]=e;});
+      events=(Array.isArray(j.events)?j.events:[]).filter(function(o){return isFinite(Number(o.lat))&&isFinite(Number(o.lon));}).map(function(o,i){
+        var e=Object.assign({},o); e.id=str(o.id)||("e"+i); e.p=[Number(o.lon),Number(o.lat)]; e.seed=(i*0.37)%2;
+        if(old[e.id]){e.vis=old[e.id].vis; e.t0=old[e.id].t0;} return e;});
+      lastKey="";
+      var d=j.updatedAt?new Date(str(j.updatedAt)):null, f=$("fresh");
+      f.textContent=(d&&!isNaN(d))?"Last refreshed "+d.toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):"Last refresh unknown";
+    }).catch(function(){ $("fresh").textContent="The event list could not be loaded. Reload to try again."; lastKey=""; });
+  }
+  load();
+  document.addEventListener("visibilitychange",function(){if(!document.hidden){prev=performance.now(); load();}});
+  if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(function(){});}
+})();
+</script>
+</body>
+</html>
