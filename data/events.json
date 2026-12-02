@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:48:31Z",
+  "updatedAt": "2026-12-02T06:50:30Z",
   "updatedBy": "Claude, daily refresh",
   "events": [
     {
@@ -689,6 +689,22 @@
       "advice": "Staff in Southern California should avoid driving on 1 December, consider working from home, and follow local evacuation warnings, especially near burn scars. Expect road closures and travel disruption in LA, San Diego and Phoenix through 2 December.",
       "source": "ABC News",
       "source_url": "https://abcnews.com/US/socal-bracing-life-threatening-flooding-mayor-karen-bass/story?id=138530639"
+    },
+    {
+      "id": "chiapas-mexico-quake",
+      "title": "M6.8 earthquake, Chiapas",
+      "category": "earthquake",
+      "country": "Mexico",
+      "place": "Near Nueva Palestina, Chiapas (felt in Mexico City)",
+      "lat": 16.8,
+      "lon": -92.3,
+      "severity": 2,
+      "started": "2026-11-30",
+      "updated": "2026-12-01",
+      "summary": "A magnitude 6.8 earthquake struck southern Mexico on 30 November at 7:36am local time, at a depth of about 139 km (USGS, as reported by CNN). Seven people were injured and none reported killed; schools in at least 11 Chiapas municipalities and church buildings were damaged, and Pemex briefly shut units at its Salina Cruz refinery in Oaxaca as a precaution. Tremors were felt in Mexico City.",
+      "advice": "Expect possible aftershocks and local damage inspections in Chiapas and Oaxaca; follow civil protection guidance and check building safety before re-entering. Allow extra time for travel and school or office closures in the area.",
+      "source": "The Nation (citing CNN and USGS)",
+      "source_url": "https://nationthailand.com/news/world/40074122"
     }
   ]
 }
