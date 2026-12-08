@@ -19,4 +19,3 @@ Severity is an editorial assessment of risk to people on the ground, not an offi
 
 Open the site in Chrome or Edge and choose "Install" in the address bar or browser menu.
 
-Working draft built on the Didomi Design System.

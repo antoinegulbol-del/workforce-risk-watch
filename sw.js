@@ -1,5 +1,5 @@
 /* Workforce Risk Watch service worker: app shell cached, event data network-first with offline fallback. */
-const CACHE = "riskwatch-v3";
+const CACHE = "riskwatch-v4";
 const SHELL = ["./", "index.html", "globe.html", "img/earth.jpg", "img/clouds.jpg", "world.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => {
