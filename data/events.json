@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:49:19Z",
+  "updatedAt": "2026-12-10T06:55:28Z",
   "updatedBy": "Claude, daily refresh",
   "events": [
     {
@@ -64,22 +64,6 @@
       "started": "2026-12-03",
       "summary": "Security staff at Barcelona-El Prat (union CSIF) began strike action on 4 December, with long queues reported on day one despite a 90% minimum-service requirement; per a 7 December report the action is set to continue until 7 January 2027 unless an agreement is reached.",
       "title": "Spain: security screening strike called at Barcelona-El Prat airport from 3 December",
-      "updated": "2026-12-07"
-    },
-    {
-      "id": "belgium-atc-strike-notice",
-      "advice": "Anyone flying to, from or over Belgium in December should watch airline notifications and keep bookings flexible.",
-      "category": "unrest",
-      "country": "Belgium",
-      "lat": 50.85,
-      "lon": 4.35,
-      "place": "Brussels and all Belgian airports",
-      "severity": 1,
-      "source": "Travel Tomorrow",
-      "source_url": "https://traveltomorrow.com/christmas-travel-disruption-looms-as-strikes-spread-across-european-airports/",
-      "started": "2026-11-23",
-      "summary": "A strike notice by air traffic control unions at skeyes covers the period to 9 January 2027 for Brussels, Charleroi, Liège, Antwerp and Ostend airports. As of 7 December no strike dates had been set; the unions say they would aim to act before 20 December and action could start as early as 9 December.",
-      "title": "Belgium: air traffic control strike notice from 9 December",
       "updated": "2026-12-07"
     },
     {
@@ -267,12 +251,12 @@
       "lon": 34.4,
       "place": "Gaza Strip and West Bank",
       "severity": 3,
-      "source": "Drop Site News",
-      "source_url": "https://www.dropsitenews.com/p/congress-epstein-fuel-shortage-gaza-ansarallah-syria-saudi-arabia",
+      "source": "newsru.co.il",
+      "source_url": "https://www.newsru.co.il/israel/7dec2026/d1158.html",
       "started": "2023-10-07",
-      "summary": "Winter flooding affected 67 displacement sites in Gaza (about 5,000 families) on 3 December and a fuel shortage halted the central oxygen plant. Reported toll since 7 October 2023 is 74,809 killed, including at least 1,736 since the 11 October 2025 ceasefire.",
+      "summary": "Israeli strikes continued despite the ceasefire: on 6 December Israel said it struck Nafiz Sabih, reported head of Hamas's military wing in Gaza, with about six killed; on 7 December a strike in northern Gaza City killed at least two. Israeli forces also continued raids in Tubas, Hebron, Jenin and other West Bank areas. Winter flooding affected 67 displacement sites in Gaza on 3 December.",
       "title": "Gaza and West Bank: Israel approves first foreign force entry, strikes continue",
-      "updated": "2026-12-03"
+      "updated": "2026-12-07"
     },
     {
       "id": "greece-storm-argos",
@@ -315,10 +299,10 @@
       "lon": 55.9,
       "place": "Strait of Hormuz, Qeshm Island, Gulf region",
       "severity": 3,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war",
+      "source": "Al Jazeera / Iran International",
+      "source_url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
       "started": "2026-03-01",
-      "summary": "The US-Iran war is in its ninth month with talks stalled: Al Jazeera reported on 7 December that the June memorandum has collapsed and Qatar's prime minister called daily attacks on Hormuz shipping a 'new normal'. The Jerusalem Post (3 December) reported that at least two tankers hit sea mines that week and that ships leaving the strait under US protection have been struck every week since 14 November; Iran's navy claimed three more tankers hit mines on 4 December. A third US carrier has joined the region.",
+      "summary": "The US-Iran war is in its ninth month with talks stalled and the Strait of Hormuz largely closed. On 4 December the IMO confirmed about 150 attacks on commercial vessels this year, with at least 26 seafarers killed and about 6,000 still trapped in the Gulf (UN Security Council briefing, via Iran International). A US F-16 crashed near the strait on 4 December and its pilot was rescued; on 6 December an IRGC navy commander claimed transits had fallen to five or six vessels a day from about 130 (an Iranian claim, unverified).",
       "title": "US-Iran confrontation: more tankers hit by mines in closed Strait of Hormuz",
       "updated": "2026-12-07"
     },
@@ -555,10 +539,10 @@
       "lon": 30.52,
       "place": "Kyiv, Kharkiv, Zaporizhzhia, Poltava region and nationwide",
       "severity": 3,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+      "source": "Institute for the Study of War (Critical Threats)",
+      "source_url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-5-2026",
       "started": "2022-02-24",
-      "summary": "Russian attacks killed at least 12 people across Ukraine on 4-5 December, including at least 4 in Kyiv and Kaniv from ballistic missiles, 4 in Zaporizhzhia city and 2 from a glide bomb in Balabyne; President Zelensky said Ukraine lacks interceptors for ballistic missiles. Kaniv's dam, the town's only road across the Dnipro, was closed after structural damage. Earlier, a daytime attack on Kyiv on 1 December killed at least 5 and injured 63 (Kyiv Independent).",
+      "summary": "Overnight on 4-5 December Russia launched 123 drones and 25 Kh-101 cruise missiles plus ballistic missiles; at least four people were killed, a strike on a Zaporizhzhia aid site killed three and drone strikes injured six in Zaporizhzhia city. Missiles hit the Kaniv hydropower station and energy facilities in six regions, and Ukraine's General Staff says Russia averaged over 250 drones a day from 28 November to 4 December. An IAEA-brokered local ceasefire on 5 December allowed repairs to the Zaporizhzhia nuclear plant's power line (ISW).",
       "title": "Russia-Ukraine war: deadly strikes on Kyiv and Kharkiv, record Ukrainian drone attack claimed",
       "updated": "2026-12-05"
     },
