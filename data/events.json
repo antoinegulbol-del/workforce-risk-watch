@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:55:28Z",
+  "updatedAt": "2026-12-11T06:53:01Z",
   "updatedBy": "Claude, daily refresh",
   "events": [
     {
@@ -131,6 +131,22 @@
       "updated": "2026-11-29"
     },
     {
+      "id": "cyclone-kaani-sri-lanka-maldives",
+      "advice": "Avoid non-essential travel to southern Sri Lanka and the Maldives, expect flight, ferry and rail disruption, and follow local disaster-management instructions.",
+      "category": "storm",
+      "country": "Sri Lanka / Maldives",
+      "lat": 4.5,
+      "lon": 73.5,
+      "place": "South of Sri Lanka to the Maldives (approximate)",
+      "severity": 2,
+      "source": "The Pioneer (Pioneer News Service)",
+      "source_url": "https://dailypioneer.com/environment/cyclone-kaani-maldives-sri-lanka-evacuations",
+      "started": "2026-12-07",
+      "summary": "More than 2,400 people are in 42 shelters in Sri Lanka and over 23,000 are affected by the cyclone and heavy monsoon rain, with landslide warnings, reservoir releases from more than 20 dams and rail disruption; no deaths were reported in the article. India's weather department forecasts Kaani to cross the Maldives as a severe cyclonic storm on 11 December with winds of 110-120 km/h and gusts to 130 km/h (forecast, not observed).",
+      "title": "Cyclone Kaani: evacuations in Sri Lanka, Maldives in forecast path",
+      "updated": "2026-12-10"
+    },
+    {
       "id": "drc-east",
       "advice": "Avoid travel to eastern DR Congo. See the separate Ebola entry for health precautions.",
       "category": "conflict",
@@ -155,12 +171,12 @@
       "lon": 30.25,
       "place": "Ituri, North Kivu and six other provinces",
       "severity": 3,
-      "source": "ECDC",
-      "source_url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026",
+      "source": "Contagion Live (CDC data)",
+      "source_url": "https://www.contagionlive.com/view/ebola-outbreak-nears-12-700-cases-as-drc-confirmed-deaths-reach-6289",
       "started": "2026-05-15",
-      "summary": "ECDC's 3 December update puts the Bundibugyo outbreak in DR Congo at 12,484 confirmed cases and 6,162 related deaths (data to 1 December), up from 12,021 cases and 5,904 deaths a week earlier, across 8 provinces led by Ituri and North Kivu; ECDC says community transmission is ongoing and the outbreak is likely larger than reported. Outside DR Congo, Uganda has reported 20 cases, Kenya 9 and Nigeria 1 (medically evacuated to Switzerland). ECDC rates the risk as low for EU/EEA residents travelling to affected areas and very low for the general EU/EEA population.",
+      "summary": "As of 4 December the outbreak totals 12,699 confirmed cases and 6,293 confirmed deaths (CDC data reported 8 December), up 414 cases from 12,285 a week earlier; DR Congo accounts for 12,668 cases and 6,289 deaths across 8 provinces. Counts outside DR Congo were unchanged: Uganda 20, Kenya 9, Nigeria 1 and France 1 confirmed cases. The CDC describes it as the second-largest Ebola outbreak on record, with about 59 new confirmed cases per day in the latest week.",
       "title": "Ebola (Bundibugyo virus) outbreak, international health emergency",
-      "updated": "2026-12-03"
+      "updated": "2026-12-08"
     },
     {
       "id": "ecuador-el-nino-floods",
@@ -299,12 +315,12 @@
       "lon": 55.9,
       "place": "Strait of Hormuz, Qeshm Island, Gulf region",
       "severity": 3,
-      "source": "Al Jazeera / Iran International",
-      "source_url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
       "started": "2026-03-01",
-      "summary": "The US-Iran war is in its ninth month with talks stalled and the Strait of Hormuz largely closed. On 4 December the IMO confirmed about 150 attacks on commercial vessels this year, with at least 26 seafarers killed and about 6,000 still trapped in the Gulf (UN Security Council briefing, via Iran International). A US F-16 crashed near the strait on 4 December and its pilot was rescued; on 6 December an IRGC navy commander claimed transits had fallen to five or six vessels a day from about 130 (an Iranian claim, unverified).",
-      "title": "US-Iran confrontation: more tankers hit by mines in closed Strait of Hormuz",
-      "updated": "2026-12-07"
+      "summary": "The US-Iran war is in its ninth month with no active negotiations and competing US and Iranian blockades around the Strait of Hormuz. The IMO has confirmed at least 150 incidents involving commercial vessels since the war began (as of 2 December). On 8 December Qatar said its LNG tanker Umm Slal was attacked and blamed Iran, Iran's navy reported two oil tankers hit mines in the eastern strait, and the US announced new sanctions on dozens of Iran-linked targets; Brent traded near $90.75.",
+      "title": "US-Iran confrontation: tankers hit in closed Strait of Hormuz, new US sanctions",
+      "updated": "2026-12-08"
     },
     {
       "id": "italy-december-strikes",
@@ -318,7 +334,7 @@
       "source": "Travel Tomorrow",
       "source_url": "https://traveltomorrow.com/christmas-travel-disruption-looms-as-strikes-spread-across-european-airports/",
       "started": "2026-12-14",
-      "summary": "Per a 7 December report, ground handling at Rome Fiumicino and Ciampino strikes for 24 hours on 14 December (security staff there for 8 hours), Bologna air traffic control for 24 hours on 15 December, and Bologna cleaning staff on 16 December. The report notes Italian rules restrict strikes from 18 December to 7 January.",
+      "summary": "Italy held a nationwide general strike on 4 December that cancelled dozens of flights (38 departures expected at Milan Malpensa, 9 at Rome Fiumicino, per flight-tracking data cited by Rus Tourism News) and closed Rome metro lines A and C for part of the day. Per a 7 December report, ground handling at Rome Fiumicino and Ciampino strikes for 24 hours on 14 December, Bologna air traffic control on 15 December, and further local action is planned.",
       "title": "Italy: airport strikes on 14-16 December, then air strike ban",
       "updated": "2026-12-07"
     },
@@ -347,12 +363,12 @@
       "lon": 35.86,
       "place": "South Lebanon, Beqaa Valley",
       "severity": 3,
-      "source": "blue News (Keystone-SDA)",
-      "source_url": "https://www.bluewin.ch/en/news/clashes-break-out-again-during-hezbollah-protests-in-beirut-li.3700223",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
       "started": "2026-03-02",
-      "summary": "Clashes broke out again in Beirut on 5 December as Hezbollah supporters blocked access roads to Beirut airport with burning tyres and police used tear gas; police reported at least 29 officers injured and Hezbollah about 30 protesters injured. Hezbollah's leader announced further demonstrations and sit-ins over a government decision to send an explosives case to the Judicial Council. Israeli strikes in southern Lebanon continued on 4 December despite the ceasefire.",
+      "summary": "Hezbollah supporters have blocked roads in Beirut since 1 December over the government's decision to refer a Hezbollah-linked explosives case to the Judicial Council, and President Aoun said there is 'no going back'. On 8 December three soldiers, one civilian and internal security personnel were injured when a car hit military vehicles at a Beirut protest. This follows clashes on 5 December near the airport road.",
       "title": "Lebanon: Israeli strikes continue despite truce",
-      "updated": "2026-12-05"
+      "updated": "2026-12-08"
     },
     {
       "id": "london-tube-strikes",
@@ -475,12 +491,12 @@
       "lon": 46.68,
       "place": "Riyadh, Jeddah, Eastern Province, Jazan",
       "severity": 3,
-      "source": "Xinhua via China Daily HK",
-      "source_url": "https://www.chinadailyhk.com/article/643836",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
       "started": "2026-11-19",
-      "summary": "On 7 December the Houthi group said Saudi strikes had killed 15 people and wounded 55 over 48 hours, and claimed 128 air and missile strikes in 24 hours on Sanaa and six other provinces (Houthi-side figures, not independently verified). The Saudi-led coalition said it intercepted a Houthi drone aimed at the Riyadh region; Saudi Civil Defense said a Houthi drone attack on an office tower in Riyadh caused limited damage with no injuries, and the coalition reported an attack on a power plant on Farasan Island. The coalition had announced a 'decisive military response' on 5 December.",
+      "summary": "On 8 December the Saudi-led coalition said it destroyed two Houthi ballistic missiles aimed at Riyadh, with a tower materially damaged, and civil-defence alerts were issued for Riyadh and the Eastern Province before being lifted. Four people were wounded in a Houthi drone attack on a petrol station in Khamis Mushait. The Houthis say the coalition carried out 133 air strikes in 24 hours (Houthi-side claim, not independently verified).",
       "title": "Saudi Arabia: Houthi missile attacks continue, Jeddah port claimed as target",
-      "updated": "2026-12-07"
+      "updated": "2026-12-08"
     },
     {
       "id": "south-sudan-election",
@@ -539,12 +555,12 @@
       "lon": 30.52,
       "place": "Kyiv, Kharkiv, Zaporizhzhia, Poltava region and nationwide",
       "severity": 3,
-      "source": "Institute for the Study of War (Critical Threats)",
-      "source_url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-5-2026",
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/09/four-killed-as-russia-hammers-two-ukrainian-regions-in-massive-overnight-strikes",
       "started": "2022-02-24",
-      "summary": "Overnight on 4-5 December Russia launched 123 drones and 25 Kh-101 cruise missiles plus ballistic missiles; at least four people were killed, a strike on a Zaporizhzhia aid site killed three and drone strikes injured six in Zaporizhzhia city. Missiles hit the Kaniv hydropower station and energy facilities in six regions, and Ukraine's General Staff says Russia averaged over 250 drones a day from 28 November to 4 December. An IAEA-brokered local ceasefire on 5 December allowed repairs to the Zaporizhzhia nuclear plant's power line (ISW).",
+      "summary": "Overnight on 8-9 December Russian missile and drone strikes on Zaporizhzhia and the Kyiv region killed at least four people and wounded 41, according to Euronews; Russia said it targeted an iron and steel works, a missile-fuel ingredient plant and a drone factory, and industrial sites in Brovary near Kyiv were damaged. Russia has escalated aerial attacks in recent months and Ukraine is reported short of Patriot interceptors.",
       "title": "Russia-Ukraine war: deadly strikes on Kyiv and Kharkiv, record Ukrainian drone attack claimed",
-      "updated": "2026-12-05"
+      "updated": "2026-12-09"
     },
     {
       "id": "us-h5n1-dairy-workers",
@@ -571,12 +587,12 @@
       "lon": 42.95,
       "place": "Aden approaches, Hodeidah (Ras Isa), Taiz, Sanaa",
       "severity": 3,
-      "source": "Xinhua via China Daily HK",
-      "source_url": "https://www.chinadailyhk.com/article/643836",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
       "started": "2026-08-01",
-      "summary": "Fighting between Houthi forces and the Saudi-backed coalition and Yemeni government continues, breaking the 2022 UN-brokered truce. On 7 December Houthi-run media reported Saudi strikes and shelling in Sanaa and Saada, with 15 killed over 48 hours per Houthi sources (unverified). Per sources cited by Xinhua, all humanitarian flights to Sanaa airport were to be suspended from Monday 7 December because operating permits were not obtained, and an MSF charter was cancelled. On 5 December the coalition had urged civilians to leave the al-Sabaha fuel depot in Sanaa.",
+      "summary": "Fighting between Houthi forces and the Saudi-backed coalition and Yemeni government continues, with ground clashes reported on four fronts (Taiz, Lahij, eastern al-Jawf and eastern Marib). On 8 December air strikes were reported on four electricity substations in Sanaa, about 45 strikes on Mocha's airport and port, and a gas facility at Ras Isa port. Yemeni government forces claim 249 Houthi fighters killed in recent operations (a party claim, unverified).",
       "title": "Yemen: Houthis within 60 km of Aden, Ras Isa port reported hit",
-      "updated": "2026-12-07"
+      "updated": "2026-12-08"
     }
   ]
 }
