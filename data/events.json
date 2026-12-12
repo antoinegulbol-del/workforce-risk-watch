@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:53:01Z",
+  "updatedAt": "2026-12-12T06:52:30Z",
   "updatedBy": "Claude, daily refresh",
   "events": [
     {
@@ -139,10 +139,10 @@
       "lon": 73.5,
       "place": "South of Sri Lanka to the Maldives (approximate)",
       "severity": 2,
-      "source": "The Pioneer (Pioneer News Service)",
-      "source_url": "https://dailypioneer.com/environment/cyclone-kaani-maldives-sri-lanka-evacuations",
+      "source": "The Sun (AFP) / The Star (Reuters)",
+      "source_url": "https://thesun.my/news/maldives-braces-for-rare-cyclone-shuts-schools-and-orders-work-from-home/",
       "started": "2026-12-07",
-      "summary": "More than 2,400 people are in 42 shelters in Sri Lanka and over 23,000 are affected by the cyclone and heavy monsoon rain, with landslide warnings, reservoir releases from more than 20 dams and rail disruption; no deaths were reported in the article. India's weather department forecasts Kaani to cross the Maldives as a severe cyclonic storm on 11 December with winds of 110-120 km/h and gusts to 130 km/h (forecast, not observed).",
+      "summary": "Cyclone Kaani affected more than 23,000 people in Sri Lanka by 9 December, with over 2,400 evacuated to 42 shelters (Reuters). On 10 December the Maldives shut schools and told civil servants to work from home, expecting landfall by 11 December with sustained winds of 60-65 mph; it would be the first cyclone to reach the country in nearly 150 years. No deaths or injuries were reported in the Maldives at the time of writing.",
       "title": "Cyclone Kaani: evacuations in Sri Lanka, Maldives in forecast path",
       "updated": "2026-12-10"
     },
@@ -171,12 +171,12 @@
       "lon": 30.25,
       "place": "Ituri, North Kivu and six other provinces",
       "severity": 3,
-      "source": "Contagion Live (CDC data)",
-      "source_url": "https://www.contagionlive.com/view/ebola-outbreak-nears-12-700-cases-as-drc-confirmed-deaths-reach-6289",
+      "source": "ECDC",
+      "source_url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
       "started": "2026-05-15",
-      "summary": "As of 4 December the outbreak totals 12,699 confirmed cases and 6,293 confirmed deaths (CDC data reported 8 December), up 414 cases from 12,285 a week earlier; DR Congo accounts for 12,668 cases and 6,289 deaths across 8 provinces. Counts outside DR Congo were unchanged: Uganda 20, Kenya 9, Nigeria 1 and France 1 confirmed cases. The CDC describes it as the second-largest Ebola outbreak on record, with about 59 new confirmed cases per day in the latest week.",
+      "summary": "ECDC (updated 10 December) reports 12,956 confirmed cases and 6,445 related deaths in DR Congo as of 9 December, across eight provinces. Outside DR Congo, Uganda has reported 20 cases (its outbreak has ended), Kenya nine and Nigeria one (medically evacuated to Switzerland); four cases linked to the outbreak have been evacuated or imported to the EU/EEA since May. ECDC rates infection risk as low for EU/EEA travellers to affected areas and very low for people living in the EU/EEA.",
       "title": "Ebola (Bundibugyo virus) outbreak, international health emergency",
-      "updated": "2026-12-08"
+      "updated": "2026-12-10"
     },
     {
       "id": "ecuador-el-nino-floods",
@@ -443,12 +443,12 @@
       "lon": 2.55,
       "place": "Paris Charles de Gaulle and Orly airports",
       "severity": 1,
-      "source": "Travel Extra",
-      "source_url": "https://www.travelextra.ie/paris-airports-face-four-day-strike-notice-from-17-to-20-december-2026/",
+      "source": "RusTourismNews",
+      "source_url": "https://www.rustourismnews.com/2026/12/08/paris-airports-face-four-day-christmas-strike-from-december-17/",
       "started": "2026-12-17",
-      "summary": "Unions CGT and FO at Groupe ADP have filed a strike notice from 05:00 on Thursday 17 December to midnight on Sunday 20 December at Paris-Charles de Gaulle and Orly, covering ADP ground, terminal and administrative staff (not air traffic control, pilots or cabin crew). As of 7 December no cancellations had been confirmed and a notice does not guarantee a walkout.",
+      "summary": "CGT and Force Ouvrière have filed notices for a strike at Paris Charles de Gaulle and Orly from 05:00 on 17 December to midnight on 20 December, covering staff employed directly by Groupe ADP (not airlines, independent ground handlers or air traffic control). As of 8 December no cancellation programme had been confirmed and talks could still avert the action.",
       "title": "France: strike notice at Paris Charles de Gaulle and Orly airports for 17-20 December",
-      "updated": "2026-12-07"
+      "updated": "2026-12-08"
     },
     {
       "id": "peru-piura-floods",
@@ -492,11 +492,11 @@
       "place": "Riyadh, Jeddah, Eastern Province, Jazan",
       "severity": 3,
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+      "source_url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
       "started": "2026-11-19",
-      "summary": "On 8 December the Saudi-led coalition said it destroyed two Houthi ballistic missiles aimed at Riyadh, with a tower materially damaged, and civil-defence alerts were issued for Riyadh and the Eastern Province before being lifted. Four people were wounded in a Houthi drone attack on a petrol station in Khamis Mushait. The Houthis say the coalition carried out 133 air strikes in 24 hours (Houthi-side claim, not independently verified).",
+      "summary": "A Houthi attack on Riyadh's Kingdom Tower in the early hours of 9 December injured 13 people, and the coalition said it intercepted two cruise missiles aimed at the Riyadh region. On 8 December a Houthi drone attack on the al-Ahliya gas plant in Khamis Mushait injured four workers, per Saudi authorities. Saudi forces and Yemeni government forces are carrying out heavy air strikes on Houthi targets in return.",
       "title": "Saudi Arabia: Houthi missile attacks continue, Jeddah port claimed as target",
-      "updated": "2026-12-08"
+      "updated": "2026-12-10"
     },
     {
       "id": "south-sudan-election",
@@ -588,11 +588,11 @@
       "place": "Aden approaches, Hodeidah (Ras Isa), Taiz, Sanaa",
       "severity": 3,
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+      "source_url": "https://aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
       "started": "2026-08-01",
-      "summary": "Fighting between Houthi forces and the Saudi-backed coalition and Yemeni government continues, with ground clashes reported on four fronts (Taiz, Lahij, eastern al-Jawf and eastern Marib). On 8 December air strikes were reported on four electricity substations in Sanaa, about 45 strikes on Mocha's airport and port, and a gas facility at Ras Isa port. Yemeni government forces claim 249 Houthi fighters killed in recent operations (a party claim, unverified).",
+      "summary": "Air strikes on Houthi-held Sanaa intensified: Yemen's government said 133 strikes hit Houthi targets in the capital over 24 hours up to 10 December, and 675 targeting operations were carried out nationwide. The Houthi-run health ministry said 59 people were killed or wounded in Sanaa on 9 December, and the Houthis said an attack on the al-Hafa electricity substation on 8 December killed 8 and wounded 51. These are party claims and are not independently verified.",
       "title": "Yemen: Houthis within 60 km of Aden, Ras Isa port reported hit",
-      "updated": "2026-12-08"
+      "updated": "2026-12-10"
     }
   ]
 }
