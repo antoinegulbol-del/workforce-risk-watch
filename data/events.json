@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-12T06:52:30Z",
+  "updatedAt": "2026-12-13T06:53:10Z",
   "updatedBy": "Claude, daily refresh",
   "events": [
-    {
-      "id": "albania-tirana-protests",
-      "advice": "Avoid the government district and Skanderbeg Square area in central Tirana and any demonstrations, which have turned violent at short notice; follow local news for new rally dates.",
-      "category": "unrest",
-      "country": "Albania",
-      "lat": 41.33,
-      "lon": 19.82,
-      "place": "Tirana",
-      "severity": 2,
-      "source": "Reuters (via Yahoo News)",
-      "source_url": "https://www.yahoo.com/news/articles/violence-erupts-albania-second-day-163552028.html",
-      "started": "2026-10-24",
-      "summary": "Thousands marched again in Tirana on Sunday 29 November, a second consecutive day of student-led protests calling for the prime minister's resignation; protesters threw stones and firecrackers and police used tear gas, water cannon and rubber bullets. Health officials reported 12 more people injured on 29 November, after Saturday's clashes, for which injury counts vary by source (35 according to the health ministry figure reported earlier, more than 60 according to Reuters); other reports cite police as saying 20 people were arrested. No date for a further rally had been reported by 30 November, and the government has called for dialogue.",
-      "title": "Albania: second day of clashes at anti-government protests in Tirana",
-      "updated": "2026-11-29"
-    },
     {
       "id": "americas-mpox-alert",
       "advice": "Low risk for most travellers. Avoid close skin contact with people who have a rash and seek medical advice if symptoms develop.",
@@ -59,28 +43,28 @@
       "lon": 2.083,
       "place": "Barcelona-El Prat airport",
       "severity": 1,
-      "source": "Travel Tomorrow",
-      "source_url": "https://traveltomorrow.com/christmas-travel-disruption-looms-as-strikes-spread-across-european-airports/",
+      "source": "Flight Delayed",
+      "source_url": "https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights",
       "started": "2026-12-03",
-      "summary": "Security staff at Barcelona-El Prat (union CSIF) began strike action on 4 December, with long queues reported on day one despite a 90% minimum-service requirement; per a 7 December report the action is set to continue until 7 January 2027 unless an agreement is reached.",
-      "title": "Spain: security screening strike called at Barcelona-El Prat airport from 3 December",
-      "updated": "2026-12-07"
+      "summary": "Security screeners at Barcelona-El Prat struck on 4, 5 and 8 December. As of 8 December the page reports they plan further action from 21 December to 7 January if no agreement is reached; mediation was set for 11 December. Outcome of the mediation not confirmed.",
+      "title": "Spain: Barcelona-El Prat security screening strike, possible new action from 21 December",
+      "updated": "2026-12-08"
     },
     {
-      "id": "bolivia-transport-strike",
-      "advice": "Travellers in Bolivia should expect little or no road public transport and possible blockades, especially in La Paz, El Alto and Cochabamba; in La Paz the cable car network is the main alternative. Arrange airport and intercity transfers in advance and keep essentials at hand.",
+      "id": "belgium-skeyes-atc-strike-notice",
+      "title": "Belgium: air traffic control strike notice covering 9 December to 9 January",
       "category": "unrest",
-      "country": "Bolivia",
-      "lat": -16.5,
-      "lon": -68.15,
-      "place": "Nationwide",
-      "severity": 2,
-      "source": "Opinión (Bolivia)",
-      "source_url": "https://www.opinion.com.bo/pais/paro-choferes-sera-bloqueos-responden-transportistas/20261129232553999857.html",
-      "started": "2026-11-30",
-      "summary": "The talks called by the government for Sunday 29 November did not take place because drivers' leaders stayed away, and transport unions ratified an indefinite national strike from 00:00 on Monday 30 November; the government said a new meeting was set for 14:00 on 30 November at the Ministry of Public Works in La Paz, without confirmation that unions would attend. Urban transport in La Paz, El Alto and Cochabamba was due to stop, with blockades announced at points in La Paz from 06:30, while Santa Cruz city bus operators said they would run a full service and only march. The regulator cut the diesel price from 20.57 to 18.86 bolivianos per litre from 00:00 on 30 November, and a nationwide state of exception that prohibits blockades remains in force.",
-      "title": "Bolivia: indefinite transport strike called from 30 November; talks moved to Monday afternoon",
-      "updated": "2026-11-29"
+      "severity": 1,
+      "country": "Belgium",
+      "place": "Brussels (approximate)",
+      "lat": 50.9,
+      "lon": 4.5,
+      "started": "2026-12-09",
+      "updated": "2026-12-08",
+      "summary": "Unions ACV Transcom and VSOA filed a strike notice for skeyes air traffic control covering 9 December 2026 to 9 January 2027. No strike day has been set; conciliation began on 2 December.",
+      "advice": "Check flight status before travelling to or through Brussels and Belgian airports; expect possible short-notice delays or cancellations if strike days are announced.",
+      "source": "Flight Delayed",
+      "source_url": "https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights"
     },
     {
       "id": "california-storm-emergency",
@@ -227,38 +211,6 @@
       "updated": "2026-11-21"
     },
     {
-      "id": "florida-flood",
-      "advice": "Staff in affected counties should follow local evacuation orders, avoid driving through floodwater and allow for long-running road closures around Sanford and Geneva.",
-      "category": "flood",
-      "country": "United States",
-      "lat": 28.39,
-      "lon": -80.74,
-      "place": "St. Johns River: Cocoa, Lake Harney, Sanford, DeLand, Astor",
-      "severity": 2,
-      "source": "CFLDR Florida flooding tracker (compiling NWS and county data)",
-      "source_url": "https://www.cfldr.com/florida-flooding",
-      "started": "2026-11-17",
-      "summary": "On the afternoon of 29 November the St. Johns River stood at 18.05 feet at Cocoa and 13.03 feet above Lake Harney, both slightly lower than a day earlier, while Sanford held at 9.10 feet and DeLand rose to 6.41 feet, its highest in this flood. The National Weather Service forecast crests of about 9.2 feet at Sanford early on 30 November and 6.6 feet at DeLand early on 1 December, with all five forecast points in major flood and further rain possible. Brevard County reports more than 2,400 homes damaged or destroyed and Seminole County more than 500 affected; a state of emergency covers 23 counties and State Road 46 near Sanford is expected to stay closed until at least 18 December.",
-      "title": "Florida: record flooding on the St. Johns River",
-      "updated": "2026-11-29"
-    },
-    {
-      "id": "france-cost-of-living-protests",
-      "advice": "Check local prefecture notices before weekend travel to city centres and avoid any gatherings; expect closed metro stations and traffic diversions near march routes.",
-      "category": "unrest",
-      "country": "France",
-      "lat": 48.867,
-      "lon": 2.363,
-      "place": "Paris (République to Nation), Tours, Dijon, Marseille area and other cities",
-      "severity": 1,
-      "source": "Boursorama (Reuters)",
-      "source_url": "https://www.boursorama.com/actualite-economique/actualites/manifestations-pour-les-femmes-et-contre-la-vie-chere-a-paris-20bf5bb2859e279a567e67c0f91282c1",
-      "started": "2026-10-17",
-      "summary": "The interior ministry counted 44,500 marchers across France on Saturday 28 November, including 12,500 in Paris, in combined marches over the cost of living and against violence towards women; this was the lowest total since the movement began on 17 October, down from 82,500 on 21 November. No major incidents were reported on the marches, though police kept a march of about 700 people out of central Tours, where six arrests were reported. No new national Saturday date had been reported by the evening of 28 November; the ban on undeclared gatherings in eight Bouches-du-Rhône towns runs to 05:00 on 30 November.",
-      "title": "France: weekend cost-of-living protests, turnout falling",
-      "updated": "2026-11-28"
-    },
-    {
       "id": "gaza-west-bank",
       "advice": "Avoid travel to Gaza and the West Bank. Staff in Israel should follow Home Front Command instructions.",
       "category": "conflict",
@@ -267,12 +219,12 @@
       "lon": 34.4,
       "place": "Gaza Strip and West Bank",
       "severity": 3,
-      "source": "newsru.co.il",
-      "source_url": "https://www.newsru.co.il/israel/7dec2026/d1158.html",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
       "started": "2023-10-07",
-      "summary": "Israeli strikes continued despite the ceasefire: on 6 December Israel said it struck Nafiz Sabih, reported head of Hamas's military wing in Gaza, with about six killed; on 7 December a strike in northern Gaza City killed at least two. Israeli forces also continued raids in Tubas, Hebron, Jenin and other West Bank areas. Winter flooding affected 67 displacement sites in Gaza on 3 December.",
+      "summary": "Gaza health officials report at least 74,826 killed since October 2023 and 1,752 since the October 2025 ceasefire (10 December). On 11 December at least nine Palestinians were killed, including in a strike on a school sheltering displaced people in Gaza City. A winter storm on 10 December killed four people in Gaza City and damaged more than 31,000 tents; a pre-deployment survey for the International Stabilization Force is under way.",
       "title": "Gaza and West Bank: Israel approves first foreign force entry, strikes continue",
-      "updated": "2026-12-07"
+      "updated": "2026-12-11"
     },
     {
       "id": "greece-storm-argos",
@@ -316,11 +268,11 @@
       "place": "Strait of Hormuz, Qeshm Island, Gulf region",
       "severity": 3,
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
       "started": "2026-03-01",
-      "summary": "The US-Iran war is in its ninth month with no active negotiations and competing US and Iranian blockades around the Strait of Hormuz. The IMO has confirmed at least 150 incidents involving commercial vessels since the war began (as of 2 December). On 8 December Qatar said its LNG tanker Umm Slal was attacked and blamed Iran, Iran's navy reported two oil tankers hit mines in the eastern strait, and the US announced new sanctions on dozens of Iran-linked targets; Brent traded near $90.75.",
+      "summary": "The US-Iran war continues with competing US and Iranian blockades around the Strait of Hormuz. On 11 December Iran's Revolutionary Guards said two oil tankers exploded after hitting mines, and UKMTO had logged 115 incident reports in the strait since the war began. Iran announced that vessels visiting Israeli ports from 1 January will be barred from the strait; Iran is rationing energy and closing some schools, and the US says it has halted Iran's oil trade.",
       "title": "US-Iran confrontation: tankers hit in closed Strait of Hormuz, new US sanctions",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "italy-december-strikes",
@@ -331,12 +283,12 @@
       "lon": 12.5,
       "place": "Rome Fiumicino and Ciampino; Bologna",
       "severity": 1,
-      "source": "Travel Tomorrow",
-      "source_url": "https://traveltomorrow.com/christmas-travel-disruption-looms-as-strikes-spread-across-european-airports/",
+      "source": "Flight Delayed",
+      "source_url": "https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights",
       "started": "2026-12-14",
-      "summary": "Italy held a nationwide general strike on 4 December that cancelled dozens of flights (38 departures expected at Milan Malpensa, 9 at Rome Fiumicino, per flight-tracking data cited by Rus Tourism News) and closed Rome metro lines A and C for part of the day. Per a 7 December report, ground handling at Rome Fiumicino and Ciampino strikes for 24 hours on 14 December, Bologna air traffic control on 15 December, and further local action is planned.",
-      "title": "Italy: airport strikes on 14-16 December, then air strike ban",
-      "updated": "2026-12-07"
+      "summary": "Ground handling and security staff at Rome Fiumicino and Ciampino strike on Monday 14 December, and ENAV air traffic controllers at Bologna strike for 24 hours on 15 December. Italy's air-transport strike-free period runs from 18 December to 7 January, according to Flight Delayed citing the strike commission.",
+      "title": "Italy: airport strikes on 14-15 December, then a strike-free period",
+      "updated": "2026-12-08"
     },
     {
       "id": "kuwait-iran-drone-strike",
@@ -364,11 +316,11 @@
       "place": "South Lebanon, Beqaa Valley",
       "severity": 3,
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue",
       "started": "2026-03-02",
-      "summary": "Hezbollah supporters have blocked roads in Beirut since 1 December over the government's decision to refer a Hezbollah-linked explosives case to the Judicial Council, and President Aoun said there is 'no going back'. On 8 December three soldiers, one civilian and internal security personnel were injured when a car hit military vehicles at a Beirut protest. This follows clashes on 5 December near the airport road.",
+      "summary": "Israeli forces carried out a large bombing in Zawtar al-Sharqiyah, southern Lebanon, on 10 December despite the truce. In Beirut, pro-Hezbollah protesters blocked roads in the centre for the first time on 10 December after the cabinet referred Hezbollah activists to trial; the cabinet meeting was postponed because ministers could not reach the PM's office.",
       "title": "Lebanon: Israeli strikes continue despite truce",
-      "updated": "2026-12-08"
+      "updated": "2026-12-10"
     },
     {
       "id": "london-tube-strikes",
@@ -403,22 +355,6 @@
       "updated": "2026-12-02"
     },
     {
-      "id": "netherlands-regional-transport-strikes",
-      "advice": "Commuters who rely on regional buses or non-NS regional trains should check the 9292 journey planner the day before and plan alternatives on strike days.",
-      "category": "unrest",
-      "country": "Netherlands",
-      "lat": 52.09,
-      "lon": 5.12,
-      "place": "Nationwide regional public transport (map position approximate)",
-      "severity": 1,
-      "source": "Strike Tracker; University of Amsterdam notice",
-      "source_url": "https://striketracker.app/strikes-in-netherlands/netherlands-regional-transport-strike-23-24-nov-2026",
-      "started": "2026-11-23",
-      "summary": "The FNV and CNV unions have called strikes in Dutch regional public transport on Thursday 3 and Friday 4 December, with further days planned on 14, 15 and 18 December, after strikes on 23 and 24 November in a dispute over a collective agreement covering about 13,000 staff. Regional buses and regional trains run by operators such as Arriva, Qbuzz, Keolis, EBS and Transdev are affected. National rail (NS) trains and city buses, trams and metros in Amsterdam, Rotterdam and The Hague are expected to run.",
-      "title": "Netherlands: regional bus and train strikes on 3-4 December, more dates mid-month",
-      "updated": "2026-11-28"
-    },
-    {
       "id": "pakistan-balochistan-attacks",
       "advice": "Avoid travel to Balochistan, including mining and project sites. No change indicated for Karachi, Lahore or Islamabad in the source.",
       "category": "conflict",
@@ -443,28 +379,12 @@
       "lon": 2.55,
       "place": "Paris Charles de Gaulle and Orly airports",
       "severity": 1,
-      "source": "RusTourismNews",
+      "source": "Rus Tourism News",
       "source_url": "https://www.rustourismnews.com/2026/12/08/paris-airports-face-four-day-christmas-strike-from-december-17/",
       "started": "2026-12-17",
-      "summary": "CGT and Force Ouvrière have filed notices for a strike at Paris Charles de Gaulle and Orly from 05:00 on 17 December to midnight on 20 December, covering staff employed directly by Groupe ADP (not airlines, independent ground handlers or air traffic control). As of 8 December no cancellation programme had been confirmed and talks could still avert the action.",
+      "summary": "Unions CGT and FO have filed notice of a strike by airport operator staff at Paris Charles de Gaulle and Orly from 05:00 on Thursday 17 December to the end of Sunday 20 December. As of 8 December no agreement or flight-cancellation programme had been reported.",
       "title": "France: strike notice at Paris Charles de Gaulle and Orly airports for 17-20 December",
       "updated": "2026-12-08"
-    },
-    {
-      "id": "peru-piura-floods",
-      "advice": "Avoid non-essential travel in Piura and Tumbes, stay away from rivers and dry ravines, and check road conditions and local flights before travelling.",
-      "category": "flood",
-      "country": "Peru",
-      "lat": -5.19,
-      "lon": -80.63,
-      "place": "Piura city and province; Tumbes region",
-      "severity": 2,
-      "source": "Infobae (Peru)",
-      "source_url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
-      "started": "2026-11-26",
-      "summary": "Extreme rain linked to El Niño has flooded parts of Piura and Tumbes since 26 November, and the weather service's red warning for both regions was valid until 30 November as of the morning of 29 November. One death has been reported in Piura city, more than 2,000 families were counted as affected on 28 November and the president said about 400 people had been rescued. The transport ministry says national highways are passable, but local and regional roads are damaged and landslides have cut off some highland areas; power was restored to more than 9,900 customers after preventive cuts.",
-      "title": "Peru: extreme rain floods Piura and Tumbes",
-      "updated": "2026-11-29"
     },
     {
       "id": "sahel-insurgency",
@@ -492,11 +412,11 @@
       "place": "Riyadh, Jeddah, Eastern Province, Jazan",
       "severity": 3,
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
+      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
       "started": "2026-11-19",
-      "summary": "A Houthi attack on Riyadh's Kingdom Tower in the early hours of 9 December injured 13 people, and the coalition said it intercepted two cruise missiles aimed at the Riyadh region. On 8 December a Houthi drone attack on the al-Ahliya gas plant in Khamis Mushait injured four workers, per Saudi authorities. Saudi forces and Yemeni government forces are carrying out heavy air strikes on Houthi targets in return.",
+      "summary": "On 11 December the Saudi-led coalition said it intercepted two Houthi ballistic missiles aimed at Riyadh, and Saudi Civil Defence briefly issued a danger alert for the capital. Damage to Kingdom Tower in Riyadh from a Houthi attack on 9 December was reported. The US mission in Saudi Arabia urged US citizens in the region to exercise heightened vigilance, citing attacks on Saudi airports.",
       "title": "Saudi Arabia: Houthi missile attacks continue, Jeddah port claimed as target",
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     {
       "id": "south-sudan-election",
@@ -555,12 +475,12 @@
       "lon": 30.52,
       "place": "Kyiv, Kharkiv, Zaporizhzhia, Poltava region and nationwide",
       "severity": 3,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/09/four-killed-as-russia-hammers-two-ukrainian-regions-in-massive-overnight-strikes",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
       "started": "2022-02-24",
-      "summary": "Overnight on 8-9 December Russian missile and drone strikes on Zaporizhzhia and the Kyiv region killed at least four people and wounded 41, according to Euronews; Russia said it targeted an iron and steel works, a missile-fuel ingredient plant and a drone factory, and industrial sites in Brovary near Kyiv were damaged. Russia has escalated aerial attacks in recent months and Ukraine is reported short of Patriot interceptors.",
+      "summary": "Russian strikes continue across Ukraine: Al Jazeera headlines of 10-11 December report a missile attack on Kyiv, a car bomb that killed four in Kyiv and a strike on a northern shopping centre. The front line is largely static; ISW reported no advances on 8 December, and Russian and Ukrainian claims of 2026 territorial change differ widely. Ukraine continues drone strikes on Russian industrial sites.",
       "title": "Russia-Ukraine war: deadly strikes on Kyiv and Kharkiv, record Ukrainian drone attack claimed",
-      "updated": "2026-12-09"
+      "updated": "2026-12-11"
     },
     {
       "id": "us-h5n1-dairy-workers",
@@ -588,11 +508,11 @@
       "place": "Aden approaches, Hodeidah (Ras Isa), Taiz, Sanaa",
       "severity": 3,
       "source": "Al Jazeera",
-      "source_url": "https://aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
       "started": "2026-08-01",
-      "summary": "Air strikes on Houthi-held Sanaa intensified: Yemen's government said 133 strikes hit Houthi targets in the capital over 24 hours up to 10 December, and 675 targeting operations were carried out nationwide. The Houthi-run health ministry said 59 people were killed or wounded in Sanaa on 9 December, and the Houthis said an attack on the al-Hafa electricity substation on 8 December killed 8 and wounded 51. These are party claims and are not independently verified.",
+      "summary": "Houthi forces are within about 60 km of Aden (earlier reporting) and escalated around Taiz on 10 December. On 11 December the Taiz Emergency Committee said the city's last access route had been closed for a third day, cutting food, medicine, water and fuel for about 1.6 million people. Houthi-affiliated media also reported air strikes on Sanaa University on 10 December.",
       "title": "Yemen: Houthis within 60 km of Aden, Ras Isa port reported hit",
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     }
   ]
 }
