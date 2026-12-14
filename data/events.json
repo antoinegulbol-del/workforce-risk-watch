@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:53:10Z",
+  "updatedAt": "2026-12-14T06:53:08Z",
   "updatedBy": "Claude, daily refresh",
   "events": [
     {
@@ -19,22 +19,6 @@
       "updated": "2026-11-25"
     },
     {
-      "id": "bali-flood",
-      "advice": "Travellers should check road conditions, avoid river valleys and steep slopes during heavy rain and stay clear of large trees in strong wind.",
-      "category": "flood",
-      "country": "Indonesia",
-      "lat": -8.42,
-      "lon": 115.3,
-      "place": "Bali: Jembrana, Klungkung, Karangasem, Badung, Gianyar",
-      "severity": 2,
-      "source": "Radar Bali (Jawa Pos)",
-      "source_url": "https://radarbali.jawapos.com/jembrana/2611300012/air-bah-setinggi-pinggang-terjang-mendoyo-puluhan-kk-di-yehembang-terdampak",
-      "started": "2026-11-22",
-      "summary": "Waist-deep floodwater entered homes in Yehembang village, Mendoyo district, Jembrana, on the afternoon of 28 November, affecting about 20 families with no casualties, according to a report of 30 November. The same night's rain caused 11 incidents in Klungkung, Karangasem, Badung and Gianyar, with one man killed in Klungkung and two people injured by a landslide in Karangasem, and on 29 November fallen trees hit power lines in Gianyar. Earlier flooding from 22 November killed at least two people.",
-      "title": "Bali: more floods, landslides and fallen trees after heavy rain",
-      "updated": "2026-11-30"
-    },
-    {
       "id": "barcelona-airport-security-strike",
       "advice": "Passengers departing from Barcelona from 3 December should arrive earlier than usual and go straight to security, particularly around the 6-8 December holiday and Christmas.",
       "category": "unrest",
@@ -52,19 +36,19 @@
     },
     {
       "id": "belgium-skeyes-atc-strike-notice",
-      "title": "Belgium: air traffic control strike notice covering 9 December to 9 January",
+      "advice": "Check flight status before travelling to or through Brussels and Belgian airports; expect possible short-notice delays or cancellations if strike days are announced.",
       "category": "unrest",
-      "severity": 1,
       "country": "Belgium",
-      "place": "Brussels (approximate)",
       "lat": 50.9,
       "lon": 4.5,
-      "started": "2026-12-09",
-      "updated": "2026-12-08",
-      "summary": "Unions ACV Transcom and VSOA filed a strike notice for skeyes air traffic control covering 9 December 2026 to 9 January 2027. No strike day has been set; conciliation began on 2 December.",
-      "advice": "Check flight status before travelling to or through Brussels and Belgian airports; expect possible short-notice delays or cancellations if strike days are announced.",
+      "place": "Brussels (approximate)",
+      "severity": 1,
       "source": "Flight Delayed",
-      "source_url": "https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights"
+      "source_url": "https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights",
+      "started": "2026-12-09",
+      "summary": "Unions ACV Transcom and VSOA filed a strike notice for skeyes air traffic control covering 9 December 2026 to 9 January 2027. No strike day has been set; conciliation began on 2 December.",
+      "title": "Belgium: air traffic control strike notice covering 9 December to 9 January",
+      "updated": "2026-12-08"
     },
     {
       "id": "california-storm-emergency",
@@ -122,13 +106,13 @@
       "lat": 4.5,
       "lon": 73.5,
       "place": "South of Sri Lanka to the Maldives (approximate)",
-      "severity": 2,
-      "source": "The Sun (AFP) / The Star (Reuters)",
-      "source_url": "https://thesun.my/news/maldives-braces-for-rare-cyclone-shuts-schools-and-orders-work-from-home/",
+      "severity": 1,
+      "source": "News On AIR",
+      "source_url": "https://newsonair.gov.in/cyclone-kaani-to-weaken-by-tomorrow-over-5600-evacuated-in-maldives/",
       "started": "2026-12-07",
-      "summary": "Cyclone Kaani affected more than 23,000 people in Sri Lanka by 9 December, with over 2,400 evacuated to 42 shelters (Reuters). On 10 December the Maldives shut schools and told civil servants to work from home, expecting landfall by 11 December with sustained winds of 60-65 mph; it would be the first cyclone to reach the country in nearly 150 years. No deaths or injuries were reported in the Maldives at the time of writing.",
-      "title": "Cyclone Kaani: evacuations in Sri Lanka, Maldives in forecast path",
-      "updated": "2026-12-10"
+      "summary": "Cyclone Kaani's centre crossed the Maldives on 11 December after affecting more than 23,000 people in Sri Lanka by 9 December (over 2,400 evacuated). The Maldives president declared a national disaster, more than 5,600 people were moved to temporary shelters and up to 205 mm of rain fell in 24 hours; no deaths or injuries were reported in the sources read, and the cyclone was expected to weaken.",
+      "title": "Cyclone Kaani: crossed the Maldives, 5,600 sheltered, expected to weaken",
+      "updated": "2026-12-11"
     },
     {
       "id": "drc-east",
@@ -156,9 +140,9 @@
       "place": "Ituri, North Kivu and six other provinces",
       "severity": 3,
       "source": "ECDC",
-      "source_url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
+      "source_url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10",
       "started": "2026-05-15",
-      "summary": "ECDC (updated 10 December) reports 12,956 confirmed cases and 6,445 related deaths in DR Congo as of 9 December, across eight provinces. Outside DR Congo, Uganda has reported 20 cases (its outbreak has ended), Kenya nine and Nigeria one (medically evacuated to Switzerland); four cases linked to the outbreak have been evacuated or imported to the EU/EEA since May. ECDC rates infection risk as low for EU/EEA travellers to affected areas and very low for people living in the EU/EEA.",
+      "summary": "ECDC (updated 10 December) reports 12,956 confirmed cases and 6,445 related deaths in DR Congo as of 9 December across eight provinces, with 472 new cases and 283 deaths since its 3 December update; community transmission is ongoing. Outside DR Congo, Uganda has reported 20 cases, Kenya nine (two deaths) and Nigeria one, which was declared Ebola-free on 7 December. ECDC rates infection risk as low for EU/EEA travellers to affected areas and very low for people living in the EU/EEA.",
       "title": "Ebola (Bundibugyo virus) outbreak, international health emergency",
       "updated": "2026-12-10"
     },
@@ -171,12 +155,12 @@
       "lon": -79.9,
       "place": "Coastal provinces, mainly Guayas, Esmeraldas, El Oro, Los Ríos and Manabí (approximate position)",
       "severity": 2,
-      "source": "PAHO (citing El Diario and SNGR)",
-      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026",
+      "source": "PAHO (citing SNGR)",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026",
       "started": "2026-08-29",
-      "summary": "Per a 3 December media report citing Ecuador's risk management agency, El Niño-linked floods and landslides since the national red alert of 29 August have killed 36 people and injured 24, directly affecting 83,346 people across 24 provinces; the most affected include Guayas, Esmeraldas, Los Ríos, El Oro and Manabí. Figures are from media reports, not an official bulletin.",
+      "summary": "Ecuador's risk management agency reported on 6 December that El Niño-linked floods and landslides since 29 August have killed 46 people and injured 26, affecting more than 105,000 people across all 24 provinces, with 51,064 houses damaged and 17 bridges destroyed. The most affected include Guayas, Esmeraldas, Los Ríos, El Oro and Manabí.",
       "title": "Ecuador: El Niño rains, floods and landslides",
-      "updated": "2026-12-03"
+      "updated": "2026-12-06"
     },
     {
       "id": "ethiopia-eritrea",
@@ -219,28 +203,12 @@
       "lon": 34.4,
       "place": "Gaza Strip and West Bank",
       "severity": 3,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+      "source": "Asharq Al-Awsat (AFP)",
+      "source_url": "https://english.aawsat.com/node/5351669",
       "started": "2023-10-07",
-      "summary": "Gaza health officials report at least 74,826 killed since October 2023 and 1,752 since the October 2025 ceasefire (10 December). On 11 December at least nine Palestinians were killed, including in a strike on a school sheltering displaced people in Gaza City. A winter storm on 10 December killed four people in Gaza City and damaged more than 31,000 tents; a pre-deployment survey for the International Stabilization Force is under way.",
+      "summary": "Israeli strikes on 11 December killed at least 8 people in Gaza according to emergency workers (AFP), with the military reviewing five other deaths; AFP counts at least 1,728 Palestinians killed since the October 2025 ceasefire. Gadi Eisenkot was sworn in as Israeli prime minister on 10 December; his government says it will reinstate administrative detention for violent settlers, and violence against Palestinians in the West Bank is described as rising. A pre-deployment survey for the International Stabilization Force is under way.",
       "title": "Gaza and West Bank: Israel approves first foreign force entry, strikes continue",
       "updated": "2026-12-11"
-    },
-    {
-      "id": "greece-storm-argos",
-      "advice": "Check ferry and flight status before travelling, avoid flooded roads, streams and the seafront, and follow 112 alerts, especially in Crete and the Aegean islands.",
-      "category": "storm",
-      "country": "Greece",
-      "lat": 37.98,
-      "lon": 23.73,
-      "place": "Attica, western Greece, Peloponnese, Aegean islands and Crete (map position is Athens, approximate)",
-      "severity": 2,
-      "source": "ProtoThema English",
-      "source_url": "https://en.protothema.gr/2026/11/30/storm-argos-brings-gales-and-thunderstorms-on-its-final-day-after-flooding-fallen-trees-and-school-closures-the-10-areas-at-risk/",
-      "started": "2026-11-27",
-      "summary": "Storm Argos has brought heavy rain and gales to Greece since 27 November, and on 30 November Crete was under a red weather warning and the Dodecanese under orange, with emergency alerts sent to Chania and Rethymno. In Attica the fire service logged 295 storm calls by the evening of 29 November, mostly fallen trees and flooding; part of a road collapsed at Markopoulo Oropou, Serifos was flooded and schools were closed in several municipalities on 30 November. Sailing bans applied at Piraeus, Rafina and Lavrio and several ferry routes were suspended; one firefighter was injured and no deaths were reported.",
-      "title": "Greece: Storm Argos brings floods, gales and ferry cancellations",
-      "updated": "2026-11-30"
     },
     {
       "id": "haiti-gangs",
@@ -267,12 +235,12 @@
       "lon": 55.9,
       "place": "Strait of Hormuz, Qeshm Island, Gulf region",
       "severity": 3,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+      "source": "War History (aggregating CENTCOM, IRGC and Al Jazeera reports)",
+      "source_url": "https://warhistory.org/maps/iran/2026-12-10/centcom-commander-adm-brad-cooper-says-the-us-blockade-has-cost-iran-over-35-billion-in-oil-revenue-20-warships-enforce-it-and-the-strait-of-hormuzs-main-lanes-are-free-of-mines",
       "started": "2026-03-01",
-      "summary": "The US-Iran war continues with competing US and Iranian blockades around the Strait of Hormuz. On 11 December Iran's Revolutionary Guards said two oil tankers exploded after hitting mines, and UKMTO had logged 115 incident reports in the strait since the war began. Iran announced that vessels visiting Israeli ports from 1 January will be barred from the strait; Iran is rationing energy and closing some schools, and the US says it has halted Iran's oil trade.",
+      "summary": "The US blockade of Iranian oil trade and Iran's closure of the Strait of Hormuz continue. On 10 December CENTCOM said the main transit corridors were free of mines, while Iran's Revolutionary Guards claimed tankers hit mines on 11 December (two) and 13 December (three, unverified), and the Iranian army said it downed a US drone over Qeshm. The US House passed a war powers resolution 213-208 on 10 December; Iran says ships calling at Israeli ports from 1 January 2027 will be barred from the strait.",
       "title": "US-Iran confrontation: tankers hit in closed Strait of Hormuz, new US sanctions",
-      "updated": "2026-12-11"
+      "updated": "2026-12-13"
     },
     {
       "id": "italy-december-strikes",
@@ -315,12 +283,12 @@
       "lon": 35.86,
       "place": "South Lebanon, Beqaa Valley",
       "severity": 3,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue",
+      "source": "Le Temps (AFP) / Al Jazeera",
+      "source_url": "https://www.letemps.ch/en/world/live-middle-east-on-the-eisenkot-government-s-first-day-bombardments-in-gaza-and-measures-against-settlers-in-the-west-bank",
       "started": "2026-03-02",
-      "summary": "Israeli forces carried out a large bombing in Zawtar al-Sharqiyah, southern Lebanon, on 10 December despite the truce. In Beirut, pro-Hezbollah protesters blocked roads in the centre for the first time on 10 December after the cabinet referred Hezbollah activists to trial; the cabinet meeting was postponed because ministers could not reach the PM's office.",
-      "title": "Lebanon: Israeli strikes continue despite truce",
-      "updated": "2026-12-10"
+      "summary": "Pro-Hezbollah protests against the government were in their 11th consecutive day on 11 December, after the cabinet referred a seized Hezbollah explosives shipment to the Judicial Council; the UN rights chief voiced concern. Israeli forces carried out a large bombing in Zawtar al-Sharqiyah, southern Lebanon, on 10 December despite the truce.",
+      "title": "Lebanon: Hezbollah-government tensions, protests, Israeli strikes despite truce",
+      "updated": "2026-12-11"
     },
     {
       "id": "london-tube-strikes",
@@ -412,9 +380,9 @@
       "place": "Riyadh, Jeddah, Eastern Province, Jazan",
       "severity": 3,
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+      "source_url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
       "started": "2026-11-19",
-      "summary": "On 11 December the Saudi-led coalition said it intercepted two Houthi ballistic missiles aimed at Riyadh, and Saudi Civil Defence briefly issued a danger alert for the capital. Damage to Kingdom Tower in Riyadh from a Houthi attack on 9 December was reported. The US mission in Saudi Arabia urged US citizens in the region to exercise heightened vigilance, citing attacks on Saudi airports.",
+      "summary": "A Houthi drone hit the al-Ahliya gas plant at Khamis Mushait on 8 December, injuring four workers, and a Houthi attack on Riyadh's Kingdom Tower on 9 December wounded 13. On 11 December the coalition said it intercepted two Houthi ballistic missiles aimed at Riyadh and Saudi Civil Defence briefly issued a danger alert. The US mission urged US citizens in the region to exercise heightened vigilance, citing attacks on Saudi airports.",
       "title": "Saudi Arabia: Houthi missile attacks continue, Jeddah port claimed as target",
       "updated": "2026-12-11"
     },
@@ -451,22 +419,6 @@
       "updated": "2026-11-29"
     },
     {
-      "id": "thailand-flood",
-      "advice": "Travellers in southern Thailand, including Phuket and Krabi, should expect heavy rain, avoid waterways and slopes and check transport before setting out. The disaster hotline is 1784.",
-      "category": "flood",
-      "country": "Thailand",
-      "lat": 7.6,
-      "lon": 100.1,
-      "place": "Southern provinces from Prachuap Khiri Khan to Narathiwat; Phatthalung, Songkhla",
-      "severity": 2,
-      "source": "The Thaiger",
-      "source_url": "https://www.thethaiger.com/hot-news/weather/thailand-weather-today-30-november-2026",
-      "started": "2026-09-07",
-      "summary": "The forecast for 30 November is again for heavy rain in 15 southern provinces, very heavy in places in Chumphon, Surat Thani, Nakhon Si Thammarat and Songkhla, with a risk of flash floods and landslides; Phuket and Krabi are among the provinces covered. Waves of 2 to 3 metres are forecast off the south-east coast and small boats in the Gulf are advised to stay ashore for one more day. No new flood damage or casualties were reported in the source; on 24 November about 11,900 people were affected by flooding in Phatthalung.",
-      "title": "Thailand: heavy rain and flood alert continues in the south",
-      "updated": "2026-11-30"
-    },
-    {
       "id": "ukraine-war",
       "advice": "Anyone in Ukraine should follow air-raid alerts and plan for power, heating and water outages. Avoid non-essential travel; staff near Russian border regions should expect drone-related airport and road disruption.",
       "category": "conflict",
@@ -478,7 +430,7 @@
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
       "started": "2022-02-24",
-      "summary": "Russian strikes continue across Ukraine: Al Jazeera headlines of 10-11 December report a missile attack on Kyiv, a car bomb that killed four in Kyiv and a strike on a northern shopping centre. The front line is largely static; ISW reported no advances on 8 December, and Russian and Ukrainian claims of 2026 territorial change differ widely. Ukraine continues drone strikes on Russian industrial sites.",
+      "summary": "Russian strikes continue across Ukraine, including a Kyiv missile attack and a car bomb that killed four in the capital (Al Jazeera headlines, 10-11 December); Russia launched 129 drones overnight on 7-8 December (ISW). The front line is largely static. Putin claimed on 11 December that Russia took over 8,100 sq km in 2026, while ISW assesses about 83 sq km, and the Kremlin says NATO's refusal to pull back forces complicates peace prospects.",
       "title": "Russia-Ukraine war: deadly strikes on Kyiv and Kharkiv, record Ukrainian drone attack claimed",
       "updated": "2026-12-11"
     },
@@ -499,6 +451,22 @@
       "updated": "2026-11-27"
     },
     {
+      "id": "us-oklahoma-arkansas-tornado",
+      "advice": "Staff in the southern US should monitor National Weather Service warnings, expect local power and road disruption and follow local emergency instructions.",
+      "category": "storm",
+      "country": "United States",
+      "lat": 36.19,
+      "lon": -94.54,
+      "place": "Siloam Springs, Arkansas (approximate position)",
+      "severity": 2,
+      "source": "PAHO (citing NWS and NBC News)",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026",
+      "started": "2026-12-06",
+      "summary": "An EF3 tornado crossed Oklahoma and Arkansas on 6 December, injuring 36 people in Siloam Springs and damaging or destroying more than 200 buildings there; no deaths were reported. Further tornadoes damaged homes, infrastructure and power in Texas, Louisiana, Mississippi and Alabama, and the Arkansas governor declared a state of emergency.",
+      "title": "US: EF3 tornado in Oklahoma and Arkansas, further tornadoes across the South",
+      "updated": "2026-12-07"
+    },
+    {
       "id": "yemen-war",
       "advice": "Avoid all travel to Yemen. Shipping off Yemen's coasts and flights in the area may be disrupted.",
       "category": "conflict",
@@ -508,10 +476,10 @@
       "place": "Aden approaches, Hodeidah (Ras Isa), Taiz, Sanaa",
       "severity": 3,
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+      "source_url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
       "started": "2026-08-01",
-      "summary": "Houthi forces are within about 60 km of Aden (earlier reporting) and escalated around Taiz on 10 December. On 11 December the Taiz Emergency Committee said the city's last access route had been closed for a third day, cutting food, medicine, water and fuel for about 1.6 million people. Houthi-affiliated media also reported air strikes on Sanaa University on 10 December.",
-      "title": "Yemen: Houthis within 60 km of Aden, Ras Isa port reported hit",
+      "summary": "The Yemeni government and Saudi-led coalition launched an offensive ('Operation Dawn of Yemen') on 8-9 December, with the government claiming 133 air strikes on Sanaa in 24 hours. Houthi authorities say a strike on a Sanaa power substation on 8 December killed 8 and wounded 51; the coalition has not commented. Taiz remains besieged by the Houthis and its last access route was reported closed for a third day on 11 December.",
+      "title": "Yemen: Saudi-led air strikes on Sanaa intensify, Taiz besieged",
       "updated": "2026-12-11"
     }
   ]
