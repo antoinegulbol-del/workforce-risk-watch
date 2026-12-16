@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T06:53:51Z",
+ "updatedAt": "2026-12-16T06:57:20Z",
  "updatedBy": "Claude, daily refresh",
  "events": [
   {
@@ -388,19 +388,19 @@
   },
   {
    "id": "transpennine-express-strikes",
-   "title": "UK: TransPennine Express conductors' strikes 20, 24, 27 and 31 December",
+   "advice": "Check the operator's timetable before travelling on these dates and allow alternative routes, especially around Christmas and New Year.",
    "category": "unrest",
-   "severity": 1,
    "country": "United Kingdom",
-   "place": "Northern England and Scotland (TransPennine Express network)",
    "lat": 53.48,
    "lon": -2.24,
-   "started": "2026-12-09",
-   "updated": "2026-12-09",
-   "summary": "RMT conductors at TransPennine Express plan strikes on 20, 24, 27 and 31 December. No reduced timetable had been published as of 9 December, and strike days do not necessarily mean full cancellations.",
-   "advice": "Check the operator's timetable before travelling on these dates and allow alternative routes, especially around Christmas and New Year.",
+   "place": "Northern England and Scotland (TransPennine Express network)",
+   "severity": 1,
    "source": "Russia Tourism News",
-   "source_url": "https://www.rustourismnews.com/2026/12/09/transpennine-express-announces-christmas-eve-and-new-years-eve-rail-strikes/"
+   "source_url": "https://www.rustourismnews.com/2026/12/09/transpennine-express-announces-christmas-eve-and-new-years-eve-rail-strikes/",
+   "started": "2026-12-09",
+   "summary": "RMT conductors at TransPennine Express plan strikes on 20, 24, 27 and 31 December. No reduced timetable had been published as of 9 December, and strike days do not necessarily mean full cancellations.",
+   "title": "UK: TransPennine Express conductors' strikes 20, 24, 27 and 31 December",
+   "updated": "2026-12-09"
   },
   {
    "id": "ukraine-war",
@@ -427,12 +427,12 @@
    "lon": -120.5,
    "place": "Yakima County, Washington; Morrow County, Oregon (approximate position)",
    "severity": 1,
-   "source": "Avian Flu Diary, citing the CDC dashboard",
-   "source_url": "https://afludiary.blogspot.com/2026/11/cdc-confirms-2nd-dairy-associated-human.html",
+   "source": "UKHSA, outbreaks under monitoring (week 49)",
+   "source_url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-49-week-ending-6-december-2026",
    "started": "2026-10-05",
-   "summary": "The World Health Organization reported on 24 November three confirmed human cases of H5N1 avian influenza in dairy workers in Yakima County, Washington, one of whom died on 1 November. Oregon reported a first mild dairy-linked case on 19 November, and a second Oregon case was added to the CDC's avian influenza dashboard on 27 November, making five dairy-linked cases in the Pacific Northwest since mid-October. No human-to-human transmission has been reported and the risk to the general population is rated low.",
+   "summary": "UKHSA's outbreaks-under-monitoring report (published 10 December) notes one further probable human H5 case in Oregon, a dairy worker, reported in the week ending 28 November, which would be Oregon's third human case of 2026. The CDC counts 76 confirmed US human H5 cases since 2024 as of 4 December, 46 of them linked to dairy cattle. No human-to-human transmission has been reported and UKHSA rates the risk to the public as very low.",
    "title": "United States: H5N1 avian influenza in dairy workers, one death",
-   "updated": "2026-11-27"
+   "updated": "2026-12-10"
   },
   {
    "id": "us-oklahoma-arkansas-tornado",
