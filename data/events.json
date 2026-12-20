@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:57:45Z",
+  "updatedAt": "2026-12-20T06:57:34Z",
   "updatedBy": "Claude, daily refresh",
   "events": [
     {
@@ -43,12 +43,12 @@
       "lon": 2.083,
       "place": "Barcelona-El Prat airport",
       "severity": 1,
-      "source": "Flight Delayed",
-      "source_url": "https://www.flight-delayed.com/en/news/2026/12/05/strikes-christmas-2026-europe-flights",
+      "source": "Travel Extra",
+      "source_url": "https://www.travelextra.ie/christmas-strike-alerts-at-eight-spanish-airports/",
       "started": "2026-12-03",
-      "summary": "Security screeners at Barcelona-El Prat struck on 4, 5 and 8 December. As of 8 December the page reports they plan further action from 21 December to 7 January if no agreement is reached; mediation was set for 11 December. Outcome of the mediation not confirmed.",
-      "title": "Spain: Barcelona-El Prat security screening strike, possible new action from 21 December",
-      "updated": "2026-12-08"
+      "summary": "Security screening staff employed by contractor I-SEC at Barcelona-El Prat are on strike until 7 January with 90% minimum service; flights run normally but security queues may be slower. At Madrid-Barajas, baggage-sorting maintenance staff are stopping work partially five days a week until 31 January with 50% minimum service, so luggage delays are expected rather than cancellations.",
+      "title": "Spain: Barcelona-El Prat security and Madrid baggage-system strikes continue into January",
+      "updated": "2026-12-15"
     },
     {
       "id": "belgium-skeyes-atc-strike-notice",
@@ -108,27 +108,11 @@
       "place": "Ituri, North Kivu and six other provinces",
       "severity": 3,
       "source": "ECDC",
-      "source_url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10",
+      "source_url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
       "started": "2026-05-15",
-      "summary": "ECDC reported on 10 December that, as of 9 December, DR Congo had 12,956 confirmed cases including 6,445 deaths, 472 more cases and 283 more deaths than its 3 December update; eight provinces and 69 of 178 health zones are affected, with Ituri the worst hit. Uganda has reported 20 cases and Kenya 9 (2 deaths), with secondary transmission from imported cases, and Nigeria was declared Ebola-free on 7 December. WHO has warned that ongoing clashes make containment very difficult.",
-      "title": "Ebola (Bundibugyo virus) outbreak: nearly 13,000 confirmed cases in DR Congo",
-      "updated": "2026-12-10"
-    },
-    {
-      "id": "ecuador-el-nino-floods",
-      "advice": "Check road and bridge conditions before overland trips, especially between Quito and the coast, and avoid riverbanks and steep slopes during heavy rain.",
-      "category": "flood",
-      "country": "Ecuador",
-      "lat": -1.8,
-      "lon": -79.9,
-      "place": "Coastal provinces, mainly Guayas, Esmeraldas, El Oro, Los Ríos and Manabí (approximate position)",
-      "severity": 2,
-      "source": "PAHO (citing SNGR)",
-      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026",
-      "started": "2026-08-29",
-      "summary": "Ecuador's risk management agency reported on 6 December that El Niño-linked floods and landslides since 29 August have killed 46 people and injured 26, affecting more than 105,000 people across all 24 provinces, with 51,064 houses damaged and 17 bridges destroyed. The most affected include Guayas, Esmeraldas, Los Ríos, El Oro and Manabí.",
-      "title": "Ecuador: El Niño rains, floods and landslides",
-      "updated": "2026-12-06"
+      "summary": "ECDC reported on 17 December that, as of 16 December, DR Congo had 13,392 confirmed cases including 6,710 deaths, 435 more cases and 264 more deaths than in its 10 December update. Eight provinces and 69 of 178 health zones are affected, with Ituri (8,647 cases) and North Kivu (3,982) the worst hit. Uganda has reported 20 cases and Kenya 9 (2 deaths), with secondary transmission from imported cases, and ECDC says the outbreak is likely larger than reported.",
+      "title": "Ebola (Bundibugyo virus) outbreak: more than 13,000 confirmed cases in DR Congo",
+      "updated": "2026-12-17"
     },
     {
       "id": "ethiopia-eritrea",
@@ -219,12 +203,12 @@
       "lon": 55.9,
       "place": "Strait of Hormuz, Qeshm Island, Gulf region",
       "severity": 3,
-      "source": "Al Jazeera / Iran International",
-      "source_url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
       "started": "2026-03-01",
-      "summary": "Iran's navy claimed on 14 December that six tankers had hit mines in the Strait of Hormuz; CENTCOM rejected the mine claims and said shipping lanes are clear, while UKMTO reported an outbound tanker hit by an unidentified projectile off Oman. Iran says it will reopen the strait only if the US lifts its naval blockade and sanctions, and from 1 January 2027 it plans to bar ships calling at Israeli ports for up to 24 months. On 15 December US officials said oil is flowing through Hormuz except Iranian cargoes, and Qatar's prime minister discussed de-escalation with Trump; no formal talks are under way.",
+      "summary": "On 16 December Iran's Revolutionary Guards navy announced a 'new phase of management' of the Strait of Hormuz and claimed attacks on four tankers; the US military disputed the claim that mines were used. UKMTO logged 10 attacks on ships in the Gulf, Arabian Sea and Red Sea in the four days to 16 December, eight of them on oil tankers, and Iranian drones reportedly targeted vessels near Iraq, Saudi Arabia and Fujairah. An Iranian security official said Tehran had begun steps to break the US naval blockade; Gulf oil exports are reported at around 80% of pre-war levels.",
       "title": "US-Iran confrontation: Hormuz tanker incidents, US blockade, regional push for de-escalation",
-      "updated": "2026-12-15"
+      "updated": "2026-12-17"
     },
     {
       "id": "lebanon-strikes",
@@ -283,10 +267,10 @@
       "lon": -9.14,
       "place": "Lisbon, Porto, Coimbra (national rail)",
       "severity": 1,
-      "source": "Rus Tourism News",
+      "source": "RusTourismNews",
       "source_url": "https://www.rustourismnews.com/2026/12/15/portugal-faces-christmas-railway-strikes-from-december-17-through-new-year/",
       "started": "2026-12-17",
-      "summary": "According to a single outlet (Rus Tourism News, 15 December), train drivers are striking from 17 December to 1 January on CP services, with a full stoppage on 18 December and another from 8 pm on 31 December to 6 am on 1 January. CP lists Alfa Pendular and Intercidades disruption on 17-19 December, Lisbon suburban lines 18-23 December; a 25% minimum suburban service applies only on 18 December.",
+      "summary": "Train drivers' industrial action at CP runs from 17 December to 1 January, with a full-day strike on 18 December when arbitration sets minimum service at about 25% of Lisbon and Porto suburban trains. Long-distance Alfa Pendular and Intercidades services are hit on 17-19 and 31 December and 1 January, and Lisbon suburban trains on 18-23 December. A New Year's Eve stoppage is planned from 8 p.m. on 31 December to 6 a.m. on 1 January.",
       "title": "Portugal: train drivers' strikes on CP from 17 December to 1 January",
       "updated": "2026-12-15"
     },
@@ -339,6 +323,22 @@
       "updated": "2026-11-28"
     },
     {
+      "id": "spain-saerco-atc-strike",
+      "title": "Spain: air traffic controllers at eight SAERCO-run airports on strike, protected period 21 December-10 January",
+      "category": "unrest",
+      "severity": 1,
+      "country": "Spain",
+      "place": "Canary Islands, Seville, Jerez, A Coruña, Vigo, Madrid-Cuatro Vientos (map position approximate)",
+      "lat": 37.4,
+      "lon": -6.0,
+      "started": "2026-12-15",
+      "updated": "2026-12-15",
+      "summary": "Controllers employed by private operator SAERCO are on strike at eight control towers: Lanzarote, Fuerteventura, La Palma, Seville, Jerez, A Coruña, Vigo and Madrid-Cuatro Vientos. The Transport Ministry's minimum-service order runs to 31 January 2027, with heightened protection from 21 December to 10 January; Tenerife and Gran Canaria are not affected.",
+      "advice": "Check flight status before travelling through these airports over the holiday period and allow extra time for connections.",
+      "source": "Travel Extra",
+      "source_url": "https://www.travelextra.ie/christmas-strike-alerts-at-eight-spanish-airports/"
+    },
+    {
       "id": "sudan-war",
       "advice": "Avoid all travel to Sudan; drone strikes and raids occur with little warning and humanitarian access is limited.",
       "category": "conflict",
@@ -379,12 +379,12 @@
       "lon": 30.52,
       "place": "Kyiv, Kharkiv, Zaporizhzhia, Poltava region and nationwide",
       "severity": 3,
-      "source": "AP via Anchorage Daily News",
-      "source_url": "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/",
+      "source": "Le Temps",
+      "source_url": "https://www.letemps.ch/en/world/war-against-ukraine-our-coverage-from-14-to-16-december-2026",
       "started": "2022-02-24",
-      "summary": "Russia's Defense Ministry announced on 14 December three 48-hour pauses in strikes (24-26 December, 31 December-2 January, 6-8 January), warning it would respond if Ukraine does not reciprocate; Zelenskyy said on 11 December that Kyiv supports the truces. Russia launched 105 drones overnight on 12-13 December, and repeated strikes on Kherson's thermal plant left about 26,000 people without centralised heating on 13 December. Three people were killed in attacks in Dnipropetrovsk region (AP, 14 December).",
+      "summary": "A Russian ballistic missile attack on Kyiv on the evening of 15 December killed at least seven people and caused heating outages. Ukrainian, Russian and US representatives met at a Belarus border crossing on 16 December after a prisoner exchange to discuss how to document ceasefire violations. Three holiday truces have been announced: 24-26 December, 31 December-2 January and 6-8 January. Romania said its F-16s shot down an object that entered its airspace from Ukraine.",
       "title": "Russia-Ukraine war: heavy strikes on energy, three holiday ceasefires announced by Russia",
-      "updated": "2026-12-14"
+      "updated": "2026-12-16"
     },
     {
       "id": "us-h5n1-dairy-workers",
@@ -401,22 +401,6 @@
       "summary": "UKHSA's outbreaks-under-monitoring report (published 10 December) notes one further probable human H5 case in Oregon, a dairy worker, reported in the week ending 28 November, which would be Oregon's third human case of 2026. The CDC counts 76 confirmed US human H5 cases since 2024 as of 4 December, 46 of them linked to dairy cattle. No human-to-human transmission has been reported and UKHSA rates the risk to the public as very low.",
       "title": "United States: H5N1 avian influenza in dairy workers, one death",
       "updated": "2026-12-10"
-    },
-    {
-      "id": "us-oklahoma-arkansas-tornado",
-      "advice": "Staff in the southern US should monitor National Weather Service warnings, expect local power and road disruption and follow local emergency instructions.",
-      "category": "storm",
-      "country": "United States",
-      "lat": 36.19,
-      "lon": -94.54,
-      "place": "Siloam Springs, Arkansas (approximate position)",
-      "severity": 2,
-      "source": "PAHO (citing NWS and NBC News)",
-      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026",
-      "started": "2026-12-06",
-      "summary": "An EF3 tornado crossed Oklahoma and Arkansas on 6 December, injuring 36 people in Siloam Springs and damaging or destroying more than 200 buildings there; no deaths were reported. Further tornadoes damaged homes, infrastructure and power in Texas, Louisiana, Mississippi and Alabama, and the Arkansas governor declared a state of emergency.",
-      "title": "US: EF3 tornado in Oklahoma and Arkansas, further tornadoes across the South",
-      "updated": "2026-12-07"
     },
     {
       "id": "yemen-war",
