@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:57:34Z",
+  "updatedAt": "2026-12-21T08:10:00Z",
   "updatedBy": "Claude, daily refresh",
   "events": [
     {
@@ -115,6 +115,22 @@
       "updated": "2026-12-17"
     },
     {
+      "id": "ecuador-floods",
+      "advice": "Expect road closures, landslides and local service interruptions during the rainy season; check local civil-protection alerts before travelling.",
+      "category": "flood",
+      "country": "Ecuador",
+      "lat": -1.5,
+      "lon": -78.5,
+      "place": "Nationwide (approximate map position)",
+      "severity": 2,
+      "source": "PAHO Natural Hazards Monitoring",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026",
+      "started": "2026-08-29",
+      "summary": "Ecuador's risk management agency reported 46 deaths and 26 injuries from flooding and heavy rain linked to El Niño between 29 August and 6 December, with about 179,000 people impacted across all 24 provinces. More than 51,000 houses were damaged and 204 destroyed, and 62 bridges were damaged.",
+      "title": "Ecuador: El Niño floods and heavy rain, 46 dead",
+      "updated": "2026-12-06"
+    },
+    {
       "id": "ethiopia-eritrea",
       "advice": "Avoid travel to Tigray and the Eritrean border area, and monitor before travelling elsewhere in northern Ethiopia. No change for Addis Ababa at this stage.",
       "category": "conflict",
@@ -196,7 +212,7 @@
     },
     {
       "id": "iran-us",
-      "advice": "Avoid non-essential travel to Iran and the Gulf shipping area; expect disrupted shipping and possible airspace restrictions. Check embassy advice before any regional travel.",
+      "advice": "Avoid non-essential travel to Iran and the Gulf maritime area; expect shipping, fuel and flight disruption in the region and follow your government's advisories.",
       "category": "conflict",
       "country": "Iran",
       "lat": 26.8,
@@ -204,11 +220,11 @@
       "place": "Strait of Hormuz, Qeshm Island, Gulf region",
       "severity": 3,
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
       "started": "2026-03-01",
-      "summary": "On 16 December Iran's Revolutionary Guards navy announced a 'new phase of management' of the Strait of Hormuz and claimed attacks on four tankers; the US military disputed the claim that mines were used. UKMTO logged 10 attacks on ships in the Gulf, Arabian Sea and Red Sea in the four days to 16 December, eight of them on oil tankers, and Iranian drones reportedly targeted vessels near Iraq, Saudi Arabia and Fujairah. An Iranian security official said Tehran had begun steps to break the US naval blockade; Gulf oil exports are reported at around 80% of pre-war levels.",
+      "summary": "On 18 December Al Jazeera reported that Iran says it is breaking the US naval blockade, with the Revolutionary Guards claiming strikes on eight oil tankers in one day; UKMTO logged four attacks that day and ten since 13 December, and an analyst counts at least 15 vessels hit between 13 and 17 December. Attacks now also reach ships off Fujairah, outside the strait, and Iranian state claims of mine strikes and a downed US drone are unverified. The US says it is no longer seeking a deal.",
       "title": "US-Iran confrontation: Hormuz tanker incidents, US blockade, regional push for de-escalation",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "lebanon-strikes",
@@ -228,19 +244,19 @@
     },
     {
       "id": "london-tube-strikes",
-      "advice": "Staff and visitors in London should plan alternative routes on strike days and allow extra travel time.",
+      "advice": "Check TfL and RMT announcements before travelling, especially to Heathrow via the Piccadilly line; the Elizabeth line and Heathrow Express were not affected in earlier strikes.",
       "category": "unrest",
       "country": "United Kingdom",
       "lat": 51.51,
       "lon": -0.13,
       "place": "London",
       "severity": 1,
-      "source": "Rus Tourism News (citing TfL)",
-      "source_url": "https://www.rustourismnews.com/2026/12/14/london-faces-four-days-of-tube-disruption-before-christmas/",
+      "source": "Time Out London",
+      "source_url": "https://www.timeout.com/london/news/december-2026-tube-strikes-airports-heathrow-travel-guide-121426",
       "started": "2026-11-26",
-      "summary": "RMT train drivers on the London Underground struck from midday 17 to 18 December and are due to strike again from midday on 19 December to 11:59 on 20 December, over proposed changes to working arrangements. Further action is reported for January and February 2027 unless an agreement is reached. The Elizabeth line, DLR, Overground and buses are scheduled to run as usual; dates come from a secondary travel outlet, so check TfL.",
+      "summary": "Time Out's 15 December article carries an update note saying the RMT has called off the London Underground strikes planned for December 2026 and January 2027, including 17-20 December, but its body text still lists January and February 2027 dates, so the schedule is unclear.",
       "title": "London: Underground drivers' strikes, next dates 17-20 December",
-      "updated": "2026-12-14"
+      "updated": "2026-12-15"
     },
     {
       "id": "myanmar-airstrikes",
@@ -307,36 +323,20 @@
       "updated": "2026-12-14"
     },
     {
-      "id": "south-sudan-election",
-      "advice": "Reconsider non-essential travel; clashes continue in several states and the security situation may change quickly ahead of the February vote.",
-      "category": "conflict",
-      "country": "South Sudan",
-      "lat": 4.85,
-      "lon": 31.58,
-      "place": "Nationwide",
-      "severity": 2,
-      "source": "Radio Tamazuj",
-      "source_url": "https://www.radiotamazuj.org/en/news/article/nec-extends-voter-registration-by-seven-days",
-      "started": "2026-11-10",
-      "summary": "South Sudan's election commission on 28 November extended voter registration by seven days, to 5 December, citing logistics, access to remote areas and insecurity-related disruptions; about 1.3 million people had registered by the original deadline. The vote remains set for 11 February 2027. An African Union, IGAD and UN joint task force on South Sudan was launched in Addis Ababa on 27 November, where the UN mission chief said elections alone would not secure peace without respect for the ceasefire.",
-      "title": "South Sudan: voter registration extended ahead of February 2027 election",
-      "updated": "2026-11-28"
-    },
-    {
       "id": "spain-saerco-atc-strike",
-      "title": "Spain: air traffic controllers at eight SAERCO-run airports on strike, protected period 21 December-10 January",
-      "category": "unrest",
-      "severity": 1,
-      "country": "Spain",
-      "place": "Canary Islands, Seville, Jerez, A Coruña, Vigo, Madrid-Cuatro Vientos (map position approximate)",
-      "lat": 37.4,
-      "lon": -6.0,
-      "started": "2026-12-15",
-      "updated": "2026-12-15",
-      "summary": "Controllers employed by private operator SAERCO are on strike at eight control towers: Lanzarote, Fuerteventura, La Palma, Seville, Jerez, A Coruña, Vigo and Madrid-Cuatro Vientos. The Transport Ministry's minimum-service order runs to 31 January 2027, with heightened protection from 21 December to 10 January; Tenerife and Gran Canaria are not affected.",
       "advice": "Check flight status before travelling through these airports over the holiday period and allow extra time for connections.",
+      "category": "unrest",
+      "country": "Spain",
+      "lat": 37.4,
+      "lon": -6,
+      "place": "Canary Islands, Seville, Jerez, A Coruña, Vigo, Madrid-Cuatro Vientos (map position approximate)",
+      "severity": 1,
       "source": "Travel Extra",
-      "source_url": "https://www.travelextra.ie/christmas-strike-alerts-at-eight-spanish-airports/"
+      "source_url": "https://www.travelextra.ie/christmas-strike-alerts-at-eight-spanish-airports/",
+      "started": "2026-12-15",
+      "summary": "Controllers employed by private operator SAERCO are on strike at eight control towers: Lanzarote, Fuerteventura, La Palma, Seville, Jerez, A Coruña, Vigo and Madrid-Cuatro Vientos. The Transport Ministry's minimum-service order runs to 31 January 2027, with heightened protection from 21 December to 10 January; Tenerife and Gran Canaria are not affected.",
+      "title": "Spain: air traffic controllers at eight SAERCO-run airports on strike, protected period 21 December-10 January",
+      "updated": "2026-12-15"
     },
     {
       "id": "sudan-war",
