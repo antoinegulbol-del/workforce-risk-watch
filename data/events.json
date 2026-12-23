@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:05:00Z",
+  "updatedAt": "2026-12-23T07:05:00Z",
   "updatedBy": "Claude, daily refresh",
   "events": [
     {
@@ -243,6 +243,22 @@
       "updated": "2026-12-02"
     },
     {
+      "id": "portugal-airport-strikes-holidays",
+      "advice": "Employees flying with these airlines via Portugal should expect possible cancellations and check with the airline; keep flexible plans.",
+      "category": "unrest",
+      "country": "Portugal",
+      "lat": 38.78,
+      "lon": -9.13,
+      "place": "Lisbon and Porto airports",
+      "severity": 1,
+      "source": "Flight Delayed",
+      "source_url": "https://www.flight-delayed.com/en-gb/news/2026/12/05/strikes-christmas-2026-europe-flights",
+      "started": "2026-12-27",
+      "summary": "Flight Delayed lists a Ryanair ground-handling (Groundlink) strike on 27-28 December and an easyJet cabin crew (SNPVAC) strike from 30 December to 3 January affecting up to 293 flights (188 at Porto, 105 at Lisbon), per its 17 December update.",
+      "title": "Portugal: Ryanair ground handling and easyJet cabin crew strikes over the holidays",
+      "updated": "2026-12-17"
+    },
+    {
       "id": "portugal-rail-strikes",
       "advice": "Check CP's travel notices before moving by train, especially for airport connections, and consider coaches; CP offers refunds or free changes on affected tickets.",
       "category": "unrest",
@@ -340,18 +356,18 @@
     },
     {
       "id": "ukraine-war",
-      "advice": "Avoid travel to Ukraine; expect air-raid alerts, power and heating cuts. Treat the holiday truces as unconfirmed until they take effect.",
+      "advice": "Avoid travel to Ukraine; expect air-raid alerts, power and heating cuts. Treat the holiday truces as unconfirmed until they hold, and expect possible strikes just before and after them.",
       "category": "conflict",
       "country": "Ukraine",
       "lat": 50.45,
       "lon": 30.52,
       "place": "Kyiv, Kharkiv, Zaporizhzhia, Poltava region and nationwide",
       "severity": 3,
-      "source": "Al Jazeera",
-      "source_url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield",
+      "source": "Critical Threats",
+      "source_url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-18-2026",
       "started": "2022-02-24",
-      "summary": "Al Jazeera reported on 18 December that on 11 December a Russian strike on a minibus in Zaporizhzhia killed at least 6 commuters and a drone strike on a bus three hours later killed 21 and injured 33; Russian missiles and drones continue to hit energy infrastructure and Dnipro bridges, and a car bomb in Kyiv on 11 December killed a brigadier general and three officers. Ukraine has struck Russian refineries and defence plants. Three short ceasefires have been agreed for 24-25 December, 31 December-2 January and 6-8 January after prisoner exchanges on 15 and 17 December.",
-      "title": "Russia-Ukraine war: heavy strikes on energy, three holiday ceasefires announced by Russia",
+      "summary": "Critical Threats' 18 December assessment reports Russia launched 192 drones overnight on 17-18 December, causing power outages in seven regions, while Ukrainian strikes damaged the Kerch Strait rail bridge (rail traffic resumed the same morning). Russia's Defence Ministry announced holiday ceasefires from 23:01 Kyiv time on 23 December to 23:01 on 25 December, 30 December to 1 January and 5 to 7 January; Ukraine sought a truce from 24 December to 8 January, and Moscow has been reported to violate earlier truces.",
+      "title": "Russia-Ukraine war: strikes on energy and cities continue, Russian holiday ceasefires start 23 December",
       "updated": "2026-12-18"
     },
     {
@@ -385,38 +401,6 @@
       "summary": "Saudi-led air strikes on Sanaa continue: Houthi-run Saba said strikes on 19 December on a road and gas station north of Sanaa killed seven people and wounded 20 (preliminary, unverified). Yemen's foreign minister warned on 19 December that closure of the remaining access routes to Taiz, in an escalation that began on 10 December, threatens more than 1.6 million people. The coalition also says it acted against vessels allegedly smuggling supplies to the Houthi-held port of Ras Isa.",
       "title": "Yemen: Saudi-led air strikes on Sanaa intensify, Taiz besieged",
       "updated": "2026-12-19"
-    },
-    {
-      "id": "ireland-aer-lingus-cabin-crew-strikes",
-      "title": "Ireland: Aer Lingus cabin crew strikes 23 and 26 December",
-      "category": "unrest",
-      "severity": 1,
-      "country": "Ireland",
-      "place": "Dublin Airport",
-      "lat": 53.43,
-      "lon": -6.27,
-      "started": "2026-12-23",
-      "updated": "2026-12-17",
-      "summary": "Flight Delayed's strike calendar (updated 17 December) lists Aer Lingus cabin crew (Fórsa) strikes on Wednesday 23 December from 05:00 to 17:00 and Saturday 26 December from 05:00 to 19:00. Flight cancellations are possible on those days.",
-      "advice": "Check your booking and airline notifications before travelling to or from Ireland on 23 and 26 December; consider rebooking or alternative routes.",
-      "source": "Flight Delayed",
-      "source_url": "https://www.flight-delayed.com/en-gb/news/2026/12/05/strikes-christmas-2026-europe-flights"
-    },
-    {
-      "id": "portugal-airport-strikes-holidays",
-      "title": "Portugal: Ryanair ground handling and easyJet cabin crew strikes over the holidays",
-      "category": "unrest",
-      "severity": 1,
-      "country": "Portugal",
-      "place": "Lisbon and Porto airports",
-      "lat": 38.78,
-      "lon": -9.13,
-      "started": "2026-12-27",
-      "updated": "2026-12-17",
-      "summary": "Flight Delayed lists a Ryanair ground-handling (Groundlink) strike on 27-28 December and an easyJet cabin crew (SNPVAC) strike from 30 December to 3 January affecting up to 293 flights (188 at Porto, 105 at Lisbon), per its 17 December update.",
-      "advice": "Employees flying with these airlines via Portugal should expect possible cancellations and check with the airline; keep flexible plans.",
-      "source": "Flight Delayed",
-      "source_url": "https://www.flight-delayed.com/en-gb/news/2026/12/05/strikes-christmas-2026-europe-flights"
     }
   ]
 }
