@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:05:00Z",
+  "updatedAt": "2026-12-24T06:53:06Z",
   "updatedBy": "Claude, daily refresh",
   "events": [
     {
@@ -115,22 +115,6 @@
       "updated": "2026-12-17"
     },
     {
-      "id": "ecuador-floods",
-      "advice": "Expect road closures, landslides and local service interruptions during the rainy season; check local civil-protection alerts before travelling.",
-      "category": "flood",
-      "country": "Ecuador",
-      "lat": -1.5,
-      "lon": -78.5,
-      "place": "Nationwide (approximate map position)",
-      "severity": 2,
-      "source": "PAHO Natural Hazards Monitoring",
-      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026",
-      "started": "2026-08-29",
-      "summary": "Ecuador's risk management agency reported 46 deaths and 26 injuries from flooding and heavy rain linked to El Niño between 29 August and 6 December, with about 179,000 people impacted across all 24 provinces. More than 51,000 houses were damaged and 204 destroyed, and 62 bridges were damaged.",
-      "title": "Ecuador: El Niño floods and heavy rain, 46 dead",
-      "updated": "2026-12-06"
-    },
-    {
       "id": "ethiopia-eritrea",
       "advice": "Avoid travel to Tigray and the Eritrean border area, and monitor before travelling elsewhere in northern Ethiopia. No change for Addis Ababa at this stage.",
       "category": "conflict",
@@ -164,19 +148,19 @@
     },
     {
       "id": "gaza-west-bank",
-      "advice": "Avoid travel to Gaza and the West Bank. Staff in Israel should follow Home Front Command instructions.",
+      "advice": "Avoid Gaza and the West Bank flashpoints; if in Israel or the region, follow Home Front Command and embassy guidance and expect sudden road closures.",
       "category": "conflict",
       "country": "Israel / Palestine",
       "lat": 31.4,
       "lon": 34.4,
       "place": "Gaza Strip and West Bank",
       "severity": 3,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza",
+      "source": "NEWSru.co.il",
+      "source_url": "https://www.newsru.co.il/israel/22dec2026/d1173.html",
       "started": "2023-10-07",
-      "summary": "Israeli fire continued in Gaza on 13 December, including a strike on a tent in southern Deir el-Balah that killed three people; hospitals received 10 dead and 29 wounded in the previous 48 hours, per Wafa. Wafa counts 1,773 Palestinians killed since the ceasefire took effect on 11 October 2025, and the Palestinian Health Ministry reports 74,893 killed since October 2023. Evacuation warnings preceded strikes between Deir el-Balah and Khan Younis and aid entry restrictions remain.",
+      "summary": "A ceasefire is formally in force in Gaza, but Israeli air strikes and fire continued on 22 December in Gaza City, Khan Younis and central Gaza, with reported deaths; Israeli forces hold a buffer zone over more than 60% of the territory. Israeli military raids continued across the West Bank, including Nablus, Qalqilya, Hebron and Tubas. Casualty claims come from local and Israeli military sources and are not independently verified.",
       "title": "Gaza and West Bank: Israel approves first foreign force entry, strikes continue",
-      "updated": "2026-12-13"
+      "updated": "2026-12-22"
     },
     {
       "id": "haiti-gangs",
@@ -196,19 +180,19 @@
     },
     {
       "id": "iran-us",
-      "advice": "Avoid non-essential travel to Iran and the Gulf maritime area; expect shipping, fuel and flight disruption in the region and follow your government's advisories.",
+      "advice": "Avoid Gulf shipping and military-adjacent sites; check airline and embassy advisories before any travel to Iran, Iraq, Kuwait or the Gulf, as airspace closures and cancellations are possible.",
       "category": "conflict",
       "country": "Iran",
       "lat": 26.8,
       "lon": 55.9,
       "place": "Strait of Hormuz, Qeshm Island, Gulf region",
       "severity": 3,
-      "source": "Al Jazeera / Iran International",
+      "source": "Al Jazeera / WarHistory.org",
       "source_url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
       "started": "2026-03-01",
-      "summary": "Al Jazeera reported on 18 December that the Revolutionary Guards claim strikes on eight oil tankers in one day, with at least 15 vessels reportedly hit between 13 and 17 December and attacks spreading to the UAE port of Fujairah, where a tanker was reportedly hit by drones at anchor. Iranian authorities banned vessel traffic in the Strait of Hormuz from the afternoon of 19 to the morning of 20 December, citing a red-level weather warning, and the IRGC said two more tankers caught fire on 19 December after ship-to-ship transfers. The US naval blockade of Iranian oil exports continues.",
+      "summary": "The US blockade of Iranian ports continues while Iran's navy says it is moving to break it. The UKMTO has logged 93 attacks on ships in three months, with at least 15 vessels reported struck on 13-17 December, and attacks have reached waters off Fujairah and Sohar. Iran's IRGC says it targeted a US air defence system in Kuwait, which Kuwait says it intercepted missiles and drones on 22 December; claims on traffic through Hormuz conflict (about 80% reopened per US officials).",
       "title": "US-Iran confrontation: Hormuz tanker incidents, US blockade, regional push for de-escalation",
-      "updated": "2026-12-20"
+      "updated": "2026-12-21"
     },
     {
       "id": "lebanon-strikes",
@@ -273,6 +257,22 @@
       "summary": "Train drivers' industrial action at CP runs from 17 December to 1 January, with a full-day strike on 18 December when arbitration sets minimum service at about 25% of Lisbon and Porto suburban trains. Long-distance Alfa Pendular and Intercidades services are hit on 17-19 and 31 December and 1 January, and Lisbon suburban trains on 18-23 December. A New Year's Eve stoppage is planned from 8 p.m. on 31 December to 6 a.m. on 1 January.",
       "title": "Portugal: train drivers' strikes on CP from 17 December to 1 January",
       "updated": "2026-12-15"
+    },
+    {
+      "id": "russia-shikotan-quake",
+      "advice": "Low direct risk for staff; people in Hokkaido, the Kuril Islands and Kamchatka should expect aftershocks and follow local tsunami and civil-protection messages.",
+      "category": "earthquake",
+      "country": "Russia / Japan",
+      "lat": 44.03,
+      "lon": 147.61,
+      "place": "Pacific, about 78 km east of Shikotan",
+      "severity": 1,
+      "source": "Deccan Herald (Reuters)",
+      "source_url": "https://www.deccanherald.com/world/russia/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-4259691",
+      "started": "2026-12-18",
+      "summary": "A magnitude 7.1 earthquake (initially 7.2) struck east of Shikotan on 18 December, at an intermediate depth of roughly 65-80 km depending on the report. No damage or casualties were reported in the articles reviewed; reports differ on whether a tsunami warning was issued, with USGS describing only a tsunami review flag.",
+      "title": "Russia: M7.1 earthquake east of Shikotan, Kuril Islands region",
+      "updated": "2026-12-18"
     },
     {
       "id": "sahel-insurgency",
@@ -356,19 +356,19 @@
     },
     {
       "id": "ukraine-war",
-      "advice": "Avoid travel to Ukraine; expect air-raid alerts, power and heating cuts. Treat the holiday truces as unconfirmed until they hold, and expect possible strikes just before and after them.",
+      "advice": "Treat the holiday pauses as fragile: keep following local air-raid alerts and avoid travel near the front, energy sites and border regions throughout the period.",
       "category": "conflict",
       "country": "Ukraine",
       "lat": 50.45,
       "lon": 30.52,
       "place": "Kyiv, Kharkiv, Zaporizhzhia, Poltava region and nationwide",
       "severity": 3,
-      "source": "Critical Threats",
-      "source_url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-18-2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
       "started": "2022-02-24",
-      "summary": "Critical Threats' 18 December assessment reports Russia launched 192 drones overnight on 17-18 December, causing power outages in seven regions, while Ukrainian strikes damaged the Kerch Strait rail bridge (rail traffic resumed the same morning). Russia's Defence Ministry announced holiday ceasefires from 23:01 Kyiv time on 23 December to 23:01 on 25 December, 30 December to 1 January and 5 to 7 January; Ukraine sought a truce from 24 December to 8 January, and Moscow has been reported to violate earlier truces.",
+      "summary": "Strikes on energy infrastructure and cities continue. Russia's Defence Ministry announced pauses in hostilities for 24-26 December, 31 December-2 January and 6-8 January, applying only if Ukraine does likewise; the Christmas pause was reportedly requested by the US president. Previous truces have been marked by mutual accusations of violations.",
       "title": "Russia-Ukraine war: strikes on energy and cities continue, Russian holiday ceasefires start 23 December",
-      "updated": "2026-12-18"
+      "updated": "2026-12-14"
     },
     {
       "id": "us-h5n1-dairy-workers",
