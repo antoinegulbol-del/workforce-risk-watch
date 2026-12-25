@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:53:06Z",
+  "updatedAt": "2026-12-25T06:58:00Z",
   "updatedBy": "Claude, daily refresh",
   "events": [
     {
@@ -155,12 +155,12 @@
       "lon": 34.4,
       "place": "Gaza Strip and West Bank",
       "severity": 3,
-      "source": "NEWSru.co.il",
-      "source_url": "https://www.newsru.co.il/israel/22dec2026/d1173.html",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza",
       "started": "2023-10-07",
-      "summary": "A ceasefire is formally in force in Gaza, but Israeli air strikes and fire continued on 22 December in Gaza City, Khan Younis and central Gaza, with reported deaths; Israeli forces hold a buffer zone over more than 60% of the territory. Israeli military raids continued across the West Bank, including Nablus, Qalqilya, Hebron and Tubas. Casualty claims come from local and Israeli military sources and are not independently verified.",
-      "title": "Gaza and West Bank: Israel approves first foreign force entry, strikes continue",
-      "updated": "2026-12-22"
+      "summary": "Israeli strikes on 23 December killed at least five Palestinians in Deir el-Balah, Khan Younis, Maghazi, Nuseirat and other areas of Gaza, according to Al Jazeera; Gaza's Health Ministry said one of its engineers was among the dead. Al Jazeera cites a running toll of at least 1,817 Palestinians killed since the ceasefire took effect on 10 October 2025. Hamas called the Board of Peace's call for its disarmament a violation of the ceasefire terms; casualty claims are not independently verified.",
+      "title": "Gaza and West Bank: ceasefire under strain, Israeli strikes kill at least five on 23 December",
+      "updated": "2026-12-23"
     },
     {
       "id": "haiti-gangs",
@@ -177,6 +177,22 @@
       "summary": "Haiti's national police say they are reasserting control over areas seized by gangs in Port-au-Prince, with Salvadoran troops helping clear gang strongholds. The UN said this week that 297 people were killed and 150 injured between 2 and 10 December in an offensive against armed groups in Carrefour, near the capital. Gangs' capabilities still appear strong despite the gains.",
       "title": "Haiti: anti-gang operations continue, El Salvador's president issues ultimatum to gangs",
       "updated": "2026-12-18"
+    },
+    {
+      "id": "indonesia-floods-landslides",
+      "advice": "Expect road closures, flooded areas and landslide risk across Sumatra and parts of Java; allow extra travel time and follow local disaster-agency (BPBD) alerts.",
+      "category": "flood",
+      "country": "Indonesia",
+      "lat": 0.5,
+      "lon": 101.4,
+      "place": "Riau, West Sumatra, North Sumatra, Aceh and Kulon Progo (Yogyakarta); map position approximate",
+      "severity": 2,
+      "source": "The Star (Malaysia)",
+      "source_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/at-least-eight-dead-amid-floods-landslides-across-indonesia",
+      "started": "2026-12-06",
+      "summary": "Heavy seasonal rain has killed at least eight people (3 in Riau, 3 in West Sumatra, 2 in Kulon Progo) with several people missing, per The Star citing local agencies on 23 December. More than 9,200 families were affected in Riau and 9,765 families in West Sumatra, while parts of Aceh remain isolated after floods of 6 December. The weather agency BMKG warns of more extreme rainfall into early next year.",
+      "title": "Indonesia: floods and landslides in Sumatra and Yogyakarta, at least eight dead",
+      "updated": "2026-12-23"
     },
     {
       "id": "iran-us",
@@ -225,6 +241,22 @@
       "summary": "Military air strikes continue: opposition groups and a rescue official reported more than 70 civilians killed on 26 and 28 November, and The Star reported on 2 December that further strikes killed dozens in Rakhine and Kayah states. The military is also reported to be striking central Myanmar to crush resistance.",
       "title": "Myanmar: air strikes on a village, a town and a school compound kill more than 70",
       "updated": "2026-12-02"
+    },
+    {
+      "id": "peru-san-gaban-landslide",
+      "advice": "Avoid road travel in the southern Andes and Puno region; expect highway closures and landslide risk during heavy rain. Check road status and local civil-protection alerts before any journey.",
+      "category": "flood",
+      "country": "Peru",
+      "lat": -13.43,
+      "lon": -70.41,
+      "place": "San Gabán, Puno region",
+      "severity": 3,
+      "source": "Al Jazeera (AFP/Reuters)",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
+      "started": "2026-12-22",
+      "summary": "A landslide at San Gabán in Puno swept buses and other vehicles into a river on the highway linking Peru and Brazil, killing at least 23 people (about five of them children) and injuring about 100, according to Peru's ministers; searches were continuing. It is the second major landslide in about two weeks, after a 16 December mudslide in Ascensión, Huancavelica, that killed at least 13 per PAHO. Heavy El Niño-related rain prompted a nationwide state of emergency.",
+      "title": "Peru: landslide on Peru-Brazil highway at San Gabán kills at least 23",
+      "updated": "2026-12-22"
     },
     {
       "id": "portugal-airport-strikes-holidays",
@@ -291,6 +323,22 @@
       "updated": "2026-11-27"
     },
     {
+      "id": "sao-paulo-floods",
+      "advice": "Allow extra time in São Paulo during heavy rain; avoid flooded roads and underpasses and follow Defesa Civil alerts.",
+      "category": "flood",
+      "country": "Brazil",
+      "lat": -23.55,
+      "lon": -46.63,
+      "place": "São Paulo city and state",
+      "severity": 1,
+      "source": "PAHO natural hazards monitoring",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-17-december-2026",
+      "started": "2026-10-15",
+      "summary": "PAHO's 17 December hazard report, citing Brazilian media, says heavy rain on 16 December caused 80 flooding points in São Paulo city, 50 of them impassable, with 123 mm in 72 hours. Media counts 22 deaths in the state since 15 October and displaced residents in shelters; the displacement figure differs between sources.",
+      "title": "Brazil: El Niño rains flood São Paulo state",
+      "updated": "2026-12-17"
+    },
+    {
       "id": "saudi-houthi-strikes",
       "advice": "Follow Saudi civil-defence alerts and your embassy's advice; avoid Jeddah port areas, pipeline sites and border regions and keep travel plans flexible.",
       "category": "conflict",
@@ -299,12 +347,12 @@
       "lon": 46.68,
       "place": "Riyadh, Jeddah, Eastern Province, Jazan",
       "severity": 3,
-      "source": "Al Jazeera",
-      "source_url": "https://aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+      "source": "China Daily (Xinhua)",
+      "source_url": "https://www.chinadailyhk.com/hk/article/644711",
       "started": "2026-11-19",
-      "summary": "The Houthis claimed on 19 December a second strike on a power station in al-Madaya, Jazan region, and urged the evacuation of all Saudi Red Sea ports; they also say they targeted energy infrastructure in Riyadh and Jazan. Saudi authorities confirmed the earlier attack on the Jazan facility, saying a small number of customers briefly lost power after a transformer fire, with no injuries reported. Exchanges have intensified since a four-year truce collapsed in July.",
+      "summary": "On 23 December the Houthis claimed three further attacks on Saudi Arabia: the Uthmaniyah gas plant in the Eastern Province, an Aramco site in Riyadh and Jazan port, which they described as retaliation for Saudi strikes in Yemen. The Saudi-led coalition said it intercepted and destroyed a Houthi drone and, separately, five drones aimed at the Riyadh region. Damage claims by the Houthis have not been independently confirmed.",
       "title": "Saudi Arabia: Houthis claim attacks on Jeddah port and oil pipeline",
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     {
       "id": "spain-saerco-atc-strike",
@@ -363,12 +411,12 @@
       "lon": 30.52,
       "place": "Kyiv, Kharkiv, Zaporizhzhia, Poltava region and nationwide",
       "severity": 3,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+      "source": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
       "started": "2022-02-24",
-      "summary": "Strikes on energy infrastructure and cities continue. Russia's Defence Ministry announced pauses in hostilities for 24-26 December, 31 December-2 January and 6-8 January, applying only if Ukraine does likewise; the Christmas pause was reportedly requested by the US president. Previous truces have been marked by mutual accusations of violations.",
-      "title": "Russia-Ukraine war: strikes on energy and cities continue, Russian holiday ceasefires start 23 December",
-      "updated": "2026-12-14"
+      "summary": "Russia's Defence Ministry announced conditional pauses in hostilities around Christmas, New Year and Orthodox Christmas, though outlets differ on the exact hours. Kyiv Independent headlines dated 24 December report first-day violations of the Christmas pause and Russian attacks killing 14 and injuring 93 across Ukraine over one day, leaving thousands without power; article bodies could not be read, so figures are as stated in the headlines.",
+      "title": "Russia-Ukraine war: Christmas pause reported violated on first day, strikes continue",
+      "updated": "2026-12-24"
     },
     {
       "id": "us-h5n1-dairy-workers",
@@ -395,12 +443,12 @@
       "lon": 42.95,
       "place": "Aden approaches, Hodeidah (Ras Isa), Taiz, Sanaa",
       "severity": 3,
-      "source": "Al Jazeera",
-      "source_url": "https://aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+      "source": "Shafaq News",
+      "source_url": "https://shafaq.com/en/Middle-East/Saudi-strikes-kill-two-injure-21-across-Yemen",
       "started": "2026-08-01",
-      "summary": "Saudi-led air strikes on Sanaa continue: Houthi-run Saba said strikes on 19 December on a road and gas station north of Sanaa killed seven people and wounded 20 (preliminary, unverified). Yemen's foreign minister warned on 19 December that closure of the remaining access routes to Taiz, in an escalation that began on 10 December, threatens more than 1.6 million people. The coalition also says it acted against vessels allegedly smuggling supplies to the Houthi-held port of Ras Isa.",
-      "title": "Yemen: Saudi-led air strikes on Sanaa intensify, Taiz besieged",
-      "updated": "2026-12-19"
+      "summary": "Houthi-run health authorities reported that Saudi air strikes on 23 December killed two civilians and wounded 21 in Sanaa, Saada and Taiz; Houthi media separately reported a strike on a displaced-persons camp in northern Sanaa killing 17, which could not be independently verified. A Taiz-based rights group counts 314 deaths and 599 injuries in Taiz from coalition strikes between 13 July and 22 December. All casualty figures come from the warring parties.",
+      "title": "Yemen: Saudi-led air strikes continue across Sanaa, Saada and Taiz",
+      "updated": "2026-12-23"
     }
   ]
 }
