@@ -1,39 +1,7 @@
 {
-  "updatedAt": "2026-12-25T06:58:00Z",
+  "updatedAt": "2026-12-26T06:58:08Z",
   "updatedBy": "Claude, daily refresh",
   "events": [
-    {
-      "id": "americas-mpox-alert",
-      "advice": "Low risk for most travellers. Avoid close skin contact with people who have a rash and seek medical advice if symptoms develop.",
-      "category": "health",
-      "country": "Brazil / Americas",
-      "lat": -15.8,
-      "lon": -47.9,
-      "place": "Brazil and 12 other countries (map position approximate)",
-      "severity": 1,
-      "source": "PAHO",
-      "source_url": "https://www.paho.org/en/news/25-11-2026-paho-calls-stronger-surveillance-amid-increase-mpox-cases-americas",
-      "started": "2026-09-27",
-      "summary": "The Pan American Health Organization issued an epidemiological alert on 24 November over rising mpox cases since late September, mainly in Brazil, with growing detection of clade Ib. In 2026 up to November the region had recorded 3,269 confirmed cases and 4 deaths in 13 countries, including 1,325 cases and 1 death in Brazil.",
-      "title": "Americas: mpox cases rising, mainly in Brazil",
-      "updated": "2026-11-25"
-    },
-    {
-      "id": "bangladesh-mpox-first-case",
-      "advice": "Risk to travellers is low; practise usual hygiene and avoid close skin contact with anyone who has an unexplained rash. Seek medical advice if symptoms develop after travel.",
-      "category": "health",
-      "country": "Bangladesh",
-      "lat": 23.81,
-      "lon": 90.41,
-      "place": "Dhaka (approximate)",
-      "severity": 1,
-      "source": "UKHSA, outbreaks under monitoring (week 49)",
-      "source_url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-49-week-ending-6-december-2026",
-      "started": "2026-12-02",
-      "summary": "UKHSA's outbreaks-under-monitoring report lists a confirmed mpox case in a 50-year-old man who travelled from Saudi Arabia on 29 November and was admitted to a private hospital on 2 December, described as Bangladesh's first confirmed case. Authorities have stepped up port screening and isolated two contacts.",
-      "title": "Bangladesh: first confirmed mpox case, travel-associated",
-      "updated": "2026-12-10"
-    },
     {
       "id": "barcelona-airport-security-strike",
       "advice": "Passengers departing from Barcelona from 3 December should arrive earlier than usual and go straight to security, particularly around the 6-8 December holiday and Christmas.",
@@ -100,19 +68,19 @@
     },
     {
       "id": "ebola-bundibugyo",
-      "advice": "Avoid non-essential travel to affected areas of eastern DR Congo, Uganda and Kenya, and report any fever after travel to a doctor at once. ECDC rates the risk for EU/EEA travellers as low.",
+      "advice": "Avoid non-essential travel to affected areas of eastern DR Congo and report any fever after travel to a doctor at once. ECDC rates the risk for EU/EEA travellers as low.",
       "category": "health",
-      "country": "DR Congo / Uganda / Kenya",
+      "country": "DR Congo / Kenya",
       "lat": 1.56,
       "lon": 30.25,
       "place": "Ituri, North Kivu and six other provinces",
       "severity": 3,
       "source": "ECDC",
-      "source_url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+      "source_url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
       "started": "2026-05-15",
-      "summary": "ECDC reported on 17 December that, as of 16 December, DR Congo had 13,392 confirmed cases including 6,710 deaths, 435 more cases and 264 more deaths than in its 10 December update. Eight provinces and 69 of 178 health zones are affected, with Ituri (8,647 cases) and North Kivu (3,982) the worst hit. Uganda has reported 20 cases and Kenya 9 (2 deaths), with secondary transmission from imported cases, and ECDC says the outbreak is likely larger than reported.",
+      "summary": "ECDC's 23 December update says DR Congo had 13,759 confirmed cases and 6,917 related deaths as of 22 December, across eight provinces with ongoing community transmission. Uganda (20 cases) has declared its outbreak over; Kenya has reported 9 cases and Nigeria 1 (medevacked to Switzerland). ECDC rates the risk to EU/EEA travellers as low; its next update is planned for 7 January 2027.",
       "title": "Ebola (Bundibugyo virus) outbreak: more than 13,000 confirmed cases in DR Congo",
-      "updated": "2026-12-17"
+      "updated": "2026-12-23"
     },
     {
       "id": "ethiopia-eritrea",
@@ -155,12 +123,12 @@
       "lon": 34.4,
       "place": "Gaza Strip and West Bank",
       "severity": 3,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza",
+      "source": "AP via WSB-TV",
+      "source_url": "https://www.wsbtv.com/news/world/attacks-hit-gaza/TPC3KQG2LI2A5I3XMECTH26P5Y/",
       "started": "2023-10-07",
-      "summary": "Israeli strikes on 23 December killed at least five Palestinians in Deir el-Balah, Khan Younis, Maghazi, Nuseirat and other areas of Gaza, according to Al Jazeera; Gaza's Health Ministry said one of its engineers was among the dead. Al Jazeera cites a running toll of at least 1,817 Palestinians killed since the ceasefire took effect on 10 October 2025. Hamas called the Board of Peace's call for its disarmament a violation of the ceasefire terms; casualty claims are not independently verified.",
-      "title": "Gaza and West Bank: ceasefire under strain, Israeli strikes kill at least five on 23 December",
-      "updated": "2026-12-23"
+      "summary": "AP reported on 24 December that an overnight Israeli strike on a house in southern Gaza killed a married couple, and that Gaza's Health Ministry says at least 60 Palestinians have been killed since Gadi Eisenkot became Israeli prime minister earlier this month. Israeli strikes on 23 December killed at least three people in central Gaza camps. Casualty figures come from local authorities and are not independently verified.",
+      "title": "Gaza and West Bank: ceasefire under strain, Israeli strikes continue over Christmas",
+      "updated": "2026-12-24"
     },
     {
       "id": "haiti-gangs",
@@ -203,12 +171,12 @@
       "lon": 55.9,
       "place": "Strait of Hormuz, Qeshm Island, Gulf region",
       "severity": 3,
-      "source": "Al Jazeera / WarHistory.org",
-      "source_url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
+      "source": "Al Jazeera (live blog)",
+      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
       "started": "2026-03-01",
-      "summary": "The US blockade of Iranian ports continues while Iran's navy says it is moving to break it. The UKMTO has logged 93 attacks on ships in three months, with at least 15 vessels reported struck on 13-17 December, and attacks have reached waters off Fujairah and Sohar. Iran's IRGC says it targeted a US air defence system in Kuwait, which Kuwait says it intercepted missiles and drones on 22 December; claims on traffic through Hormuz conflict (about 80% reopened per US officials).",
+      "summary": "On 24 December Iran's army said two more oil tankers caught fire after hitting mines in the eastern Strait of Hormuz, its count of the 12th such incident in two days; the US Treasury Secretary disputed the mine claim. The IRGC claims to have downed another US MQ-9 drone, and drones struck two tankers off Basra, Iraq on 23 December. Separately, AP reports two Indian sailors missing after an attack on a tanker off Oman. Claims on all sides are unverified.",
       "title": "US-Iran confrontation: Hormuz tanker incidents, US blockade, regional push for de-escalation",
-      "updated": "2026-12-21"
+      "updated": "2026-12-24"
     },
     {
       "id": "lebanon-strikes",
@@ -219,12 +187,12 @@
       "lon": 35.86,
       "place": "South Lebanon, Beqaa Valley",
       "severity": 3,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
+      "source": "AP via ITV News",
+      "source_url": "https://www.itv.com/news/2026-12-23/protests-intensify-in-lebanon-and-israeli-strikes-kill-3-in-gaza",
       "started": "2026-03-02",
-      "summary": "The Israeli military said it struck underground Hezbollah infrastructure in the Bekaa Valley on 14 December, reportedly the first Lebanon strike approved by Israel's new government; no immediate casualties were reported. Israeli troops still hold a self-declared security zone about 10 km deep in southern Lebanon, Hezbollah has refused to disarm, and its supporters held rallies and blocked roads in Beirut on the same day over a weapons-smuggling case.",
-      "title": "Lebanon: Israeli strike in Bekaa under new Israeli government, Hezbollah supporters block Beirut roads",
-      "updated": "2026-12-15"
+      "summary": "AP reports that Hezbollah supporters blocked roads in and around Beirut on 23 December as anti-government protests intensified, and a large Christmas tree in a central square was set ablaze. Hezbollah later announced a two-day pause in protests and roadblocks for Christmas. Israeli troops still hold a security zone in southern Lebanon, and Israel struck Bekaa Valley targets on 14 December.",
+      "title": "Lebanon: Hezbollah supporters block Beirut roads in escalating protests",
+      "updated": "2026-12-24"
     },
     {
       "id": "myanmar-airstrikes",
@@ -235,12 +203,12 @@
       "lon": 97.08,
       "place": "Le Kyi Lone, Pekhon township, southern Shan state (approximate position); Mrauk-U, Rakhine state; Sinbaungwe township, Magway region",
       "severity": 3,
-      "source": "The Star (Malaysia)",
-      "source_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/02/military-strikes-kill-dozens-in-rakhine-and-kayah-states",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue",
       "started": "2026-11-26",
-      "summary": "Military air strikes continue: opposition groups and a rescue official reported more than 70 civilians killed on 26 and 28 November, and The Star reported on 2 December that further strikes killed dozens in Rakhine and Kayah states. The military is also reported to be striking central Myanmar to crush resistance.",
-      "title": "Myanmar: air strikes on a village, a town and a school compound kill more than 70",
-      "updated": "2026-12-02"
+      "summary": "Myanmar's military leader announced a unilateral 36-hour pause in offensives from 24 to 26 December, excluding 'self-defence'; the opposition National Unity Government called it untrustworthy. Offensives and air strikes continue in Rakhine, eastern Shan, Chin, Sagaing and Magway, and Myanmar Now reported at least 18 killed by air strikes in Karenni and Rakhine over the weekend. Al Jazeera says the war has killed more than 100,000 people and displaced 3.8 million.",
+      "title": "Myanmar: unilateral 36-hour Christmas pause as air strikes continue",
+      "updated": "2026-12-23"
     },
     {
       "id": "peru-san-gaban-landslide",
@@ -251,12 +219,12 @@
       "lon": -70.41,
       "place": "San Gabán, Puno region",
       "severity": 3,
-      "source": "Al Jazeera (AFP/Reuters)",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
+      "source": "Anadolu Agency",
+      "source_url": "https://aa.com.tr/en/americas/death-toll-in-peru-landslide-climbs-to-64-as-rescue-operations-continue/4170490",
       "started": "2026-12-22",
-      "summary": "A landslide at San Gabán in Puno swept buses and other vehicles into a river on the highway linking Peru and Brazil, killing at least 23 people (about five of them children) and injuring about 100, according to Peru's ministers; searches were continuing. It is the second major landslide in about two weeks, after a 16 December mudslide in Ascensión, Huancavelica, that killed at least 13 per PAHO. Heavy El Niño-related rain prompted a nationwide state of emergency.",
-      "title": "Peru: landslide on Peru-Brazil highway at San Gabán kills at least 23",
-      "updated": "2026-12-22"
+      "summary": "The death toll from Monday's landslide near San Gabán, Puno, reached 64 on 24 December per the public prosecutor's office, as cited by Anadolu; Euronews reported about 60 missing. At least 61 people are injured, more than 10,000 residents are isolated and about 2.4 km of the Interoceanic Highway is destroyed. Heavy El Niño-linked rain triggered the slide, and search and rescue continues.",
+      "title": "Peru: San Gabán landslide on Interoceanic Highway kills at least 64",
+      "updated": "2026-12-25"
     },
     {
       "id": "portugal-airport-strikes-holidays",
@@ -347,12 +315,12 @@
       "lon": 46.68,
       "place": "Riyadh, Jeddah, Eastern Province, Jazan",
       "severity": 3,
-      "source": "China Daily (Xinhua)",
-      "source_url": "https://www.chinadailyhk.com/hk/article/644711",
+      "source": "AP via WSB-TV",
+      "source_url": "https://www.wsbtv.com/news/world/attacks-hit-gaza/TPC3KQG2LI2A5I3XMECTH26P5Y/",
       "started": "2026-11-19",
-      "summary": "On 23 December the Houthis claimed three further attacks on Saudi Arabia: the Uthmaniyah gas plant in the Eastern Province, an Aramco site in Riyadh and Jazan port, which they described as retaliation for Saudi strikes in Yemen. The Saudi-led coalition said it intercepted and destroyed a Houthi drone and, separately, five drones aimed at the Riyadh region. Damage claims by the Houthis have not been independently confirmed.",
-      "title": "Saudi Arabia: Houthis claim attacks on Jeddah port and oil pipeline",
-      "updated": "2026-12-23"
+      "summary": "AP reports that the Houthis claimed three attacks on Saudi Arabia, targeting a refinery and a power station in Riyadh and a distillation tower at the Yanbu refinery. The Saudi-led coalition said it intercepted drones over Riyadh on the evening of 23 December, and a coalition statement reported by Al Jazeera cites four drones and a ballistic missile intercepted; no casualties were reported. Houthi damage claims are unconfirmed.",
+      "title": "Saudi Arabia: Houthis claim new attacks on Riyadh and Yanbu energy sites",
+      "updated": "2026-12-24"
     },
     {
       "id": "spain-saerco-atc-strike",
@@ -395,12 +363,12 @@
       "lon": -2.24,
       "place": "Northern England and Scotland (TransPennine Express network)",
       "severity": 1,
-      "source": "Russia Tourism News",
-      "source_url": "https://www.rustourismnews.com/2026/12/09/transpennine-express-announces-christmas-eve-and-new-years-eve-rail-strikes/",
+      "source": "RusTourismNews",
+      "source_url": "https://www.rustourismnews.com/2026/12/23/transpennine-express-christmas-strikes-to-disrupt-trains-on-three-more-days/",
       "started": "2026-12-09",
-      "summary": "RMT conductors at TransPennine Express plan strikes on 20, 24, 27 and 31 December. No reduced timetable had been published as of 9 December, and strike days do not necessarily mean full cancellations.",
-      "title": "UK: TransPennine Express conductors' strikes 20, 24, 27 and 31 December",
-      "updated": "2026-12-09"
+      "summary": "RMT conductors at TransPennine Express struck on 20 December and have three more strike days: 24, 27 and 31 December. The operator runs no scheduled trains on Christmas Day or Boxing Day, and the strike-day timetable had not been published when the article appeared. Tickets for strike dates are valid on TPE trains until 5 January 2027.",
+      "title": "UK: TransPennine Express conductors' strikes on 24, 27 and 31 December",
+      "updated": "2026-12-23"
     },
     {
       "id": "ukraine-war",
@@ -411,11 +379,11 @@
       "lon": 30.52,
       "place": "Kyiv, Kharkiv, Zaporizhzhia, Poltava region and nationwide",
       "severity": 3,
-      "source": "Kyiv Independent",
-      "source_url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
+      "source": "AP via ABC7 Chicago",
+      "source_url": "https://abc7chicago.com/post/russia-ukraine-war-news-today-hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-kyiv/20191645/",
       "started": "2022-02-24",
-      "summary": "Russia's Defence Ministry announced conditional pauses in hostilities around Christmas, New Year and Orthodox Christmas, though outlets differ on the exact hours. Kyiv Independent headlines dated 24 December report first-day violations of the Christmas pause and Russian attacks killing 14 and injuring 93 across Ukraine over one day, leaving thousands without power; article bodies could not be read, so figures are as stated in the headlines.",
-      "title": "Russia-Ukraine war: Christmas pause reported violated on first day, strikes continue",
+      "summary": "AP reported that a Russian barrage of 36 ballistic missiles, 40 cruise missiles and more than 240 drones killed 17 people across Ukraine on 23 December (7 in Zaporizhzhia, 7 in Kyiv), and a strike closed Kyiv's Podilskyi Bridge. A US-brokered 48-hour ceasefire began at 23:01 on 23 December, and Kyiv Independent headlines of 24 December report violations and further Russian attacks. Russia says 852 Ukrainian drones were intercepted overnight.",
+      "title": "Russia-Ukraine war: deadly barrage before a 48-hour Christmas ceasefire",
       "updated": "2026-12-24"
     },
     {
@@ -443,12 +411,12 @@
       "lon": 42.95,
       "place": "Aden approaches, Hodeidah (Ras Isa), Taiz, Sanaa",
       "severity": 3,
-      "source": "Shafaq News",
-      "source_url": "https://shafaq.com/en/Middle-East/Saudi-strikes-kill-two-injure-21-across-Yemen",
+      "source": "AP via WSB-TV",
+      "source_url": "https://www.wsbtv.com/news/world/attacks-hit-gaza/TPC3KQG2LI2A5I3XMECTH26P5Y/",
       "started": "2026-08-01",
-      "summary": "Houthi-run health authorities reported that Saudi air strikes on 23 December killed two civilians and wounded 21 in Sanaa, Saada and Taiz; Houthi media separately reported a strike on a displaced-persons camp in northern Sanaa killing 17, which could not be independently verified. A Taiz-based rights group counts 314 deaths and 599 injuries in Taiz from coalition strikes between 13 July and 22 December. All casualty figures come from the warring parties.",
+      "summary": "AP reports that a Saudi air strike on a house in Taiz province killed a child and injured three others, per the Houthi-run health ministry; strikes on 23 December also hit a Sanaa market (1 killed, 8 wounded) and Saada. Al Jazeera reports the Houthis seized al-Arous, which overlooks Taiz. All casualty figures come from the warring parties and are unverified.",
       "title": "Yemen: Saudi-led air strikes continue across Sanaa, Saada and Taiz",
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     }
   ]
 }
