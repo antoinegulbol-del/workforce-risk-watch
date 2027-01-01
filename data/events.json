@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:10:00Z",
+  "updatedAt": "2027-01-01T07:05:00Z",
   "updatedBy": "Claude, daily refresh",
   "events": [
     {
@@ -91,12 +91,12 @@
       "lon": 30.25,
       "place": "Ituri, North Kivu and six other provinces",
       "severity": 3,
-      "source": "ECDC",
-      "source_url": "https://www.ecdc.europa.eu/en/epipulse_event/2194",
+      "source": "UKHSA, Outbreaks under monitoring, week 51",
+      "source_url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-51-week-ending-20-december-2026",
       "started": "2026-05-15",
-      "summary": "ECDC reports 13,759 confirmed cases and 6,917 related deaths in DR Congo as of 22 December, up by 367 cases and 207 deaths since its 17 December update. Eight provinces are affected, and ECDC says the outbreak is likely larger than reported. Outside DR Congo, Uganda's outbreak has ended and Kenya was declared Ebola-free on 23 December; ECDC rates risk for the EU/EEA as very low for the general population and low for travellers to affected areas. Next ECDC update planned for 7 January 2027.",
+      "summary": "As of 19 December DR Congo had 13,637 confirmed cases and 6,843 deaths across 69 health zones in 8 provinces, up 427 cases and 245 deaths in a week; North Kivu reported the most new cases. WHO keeps the outbreak a PHEIC and rates risk very high in DR Congo. Uganda (declared over 27 Aug), Kenya (no new cases since 19 Oct) and Nigeria (declared free 7 Dec) are closed clusters.",
       "title": "Ebola (Bundibugyo virus) outbreak: more than 13,000 confirmed cases in DR Congo",
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "id": "ecuador-el-nino-emergency",
@@ -187,12 +187,12 @@
       "lon": 55.9,
       "place": "Strait of Hormuz, Qeshm Island, Gulf region",
       "severity": 3,
-      "source": "WarHistory.org (citing Iranian army/IRGC) and IBTimes Australia (AFP)",
-      "source_url": "https://www.ibtimes.com.au/tanker-attacks-tensions-strait-hormuz-1881740",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz",
       "started": "2026-03-01",
       "summary": "Iran's army and Revolutionary Guards said four more oil tankers hit naval mines near the Strait of Hormuz on 27 December, two of them ablaze; these are Iranian claims, not independently confirmed. AFP reported on 24 December that Hormuz transits were about 80% below pre-war levels (at least 174 in 10-16 December), Brent was near $93.80, and unclaimed drone attacks have hit at least nine tankers off Iraq. Disruption dates from US and Israeli attacks on Iran on 28 February 2026.",
       "title": "US-Iran confrontation: Hormuz tanker incidents, US blockade, regional push for de-escalation",
-      "updated": "2026-12-27"
+      "updated": "2026-12-29"
     },
     {
       "id": "lebanon-strikes",
@@ -259,22 +259,6 @@
       "updated": "2026-12-24"
     },
     {
-      "id": "portugal-rail-strikes",
-      "advice": "Check CP's travel notices before moving by train, especially for airport connections, and consider coaches; CP offers refunds or free changes on affected tickets.",
-      "category": "unrest",
-      "country": "Portugal",
-      "lat": 38.72,
-      "lon": -9.14,
-      "place": "Lisbon, Porto, Coimbra (national rail)",
-      "severity": 1,
-      "source": "RusTourismNews",
-      "source_url": "https://www.rustourismnews.com/2026/12/15/portugal-faces-christmas-railway-strikes-from-december-17-through-new-year/",
-      "started": "2026-12-17",
-      "summary": "Train drivers' industrial action at CP runs from 17 December to 1 January, with a full-day strike on 18 December when arbitration sets minimum service at about 25% of Lisbon and Porto suburban trains. Long-distance Alfa Pendular and Intercidades services are hit on 17-19 and 31 December and 1 January, and Lisbon suburban trains on 18-23 December. A New Year's Eve stoppage is planned from 8 p.m. on 31 December to 6 a.m. on 1 January.",
-      "title": "Portugal: train drivers' strikes on CP from 17 December to 1 January",
-      "updated": "2026-12-15"
-    },
-    {
       "id": "sahel-insurgency",
       "advice": "Avoid travel outside capital cities and follow embassy guidance in Bamako, Ouagadougou and Niamey.",
       "category": "conflict",
@@ -289,22 +273,6 @@
       "summary": "Heavily armed attackers struck a National Guard compound at Sanam, in Niger's Tillabéri region near the Mali border, early on 26 November. Niger's defence ministry gave a provisional toll of at least 13 guardsmen killed and 20 wounded. Armed groups remain active across Mali, Burkina Faso and Niger.",
       "title": "Sahel: deadly attack on a Niger National Guard post",
       "updated": "2026-11-27"
-    },
-    {
-      "id": "sao-paulo-floods",
-      "advice": "Allow extra time in São Paulo during heavy rain; avoid flooded roads and underpasses and follow Defesa Civil alerts.",
-      "category": "flood",
-      "country": "Brazil",
-      "lat": -23.55,
-      "lon": -46.63,
-      "place": "São Paulo city and state",
-      "severity": 1,
-      "source": "PAHO natural hazards monitoring",
-      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-17-december-2026",
-      "started": "2026-10-15",
-      "summary": "PAHO's 17 December hazard report, citing Brazilian media, says heavy rain on 16 December caused 80 flooding points in São Paulo city, 50 of them impassable, with 123 mm in 72 hours. Media counts 22 deaths in the state since 15 October and displaced residents in shelters; the displacement figure differs between sources.",
-      "title": "Brazil: El Niño rains flood São Paulo state",
-      "updated": "2026-12-17"
     },
     {
       "id": "saudi-houthi-strikes",
@@ -347,28 +315,12 @@
       "lon": 34.36,
       "place": "West Kordofan (Ghubaish and El Khuweirat areas); Blue Nile state (Damazin area)",
       "severity": 3,
-      "source": "Sudan Tribune",
-      "source_url": "https://sudantribune.com/article/322258",
+      "source": "UN OCHA via Defcon Level",
+      "source_url": "https://www.defconlevel.com/alert/2026-12-30-un-nearly-1-000-displaced-in-sudan-s-gedaref-state-over-a-dozen-civilians-killed-in-ukraine-authorities-say",
       "started": "2023-04-15",
-      "summary": "A joint RSF and SPLM-N force opened a new front west of Abbasiya Tagali in South Kordofan; by 11 December about 1,100 families (roughly 7,000 people) had reached Um Rawaba in North Kordofan, about 150 km east of El Obeid. Earlier, on 8 December, RSF raids in South Kordofan's Al-Mureib district killed at least 14 civilians, and OCHA reported drone strikes in West Kordofan and a suspected drone strike on a humanitarian guesthouse in Nyala.",
+      "summary": "Violence continues across Sudan: about 1,000 people were displaced in Gedaref State on 28 December (IOM, via OCHA), which cited continued escalation. Staple food prices rose for a third month in November, and WFP reached 2.5 million people in November versus 3.4 million in October because of funding shortfalls.",
       "title": "Sudan: RSF raids in South Kordofan kill at least 14 civilians, drone strikes continue",
-      "updated": "2026-12-11"
-    },
-    {
-      "id": "transpennine-express-strikes",
-      "advice": "Check the operator's timetable before travelling on these dates and allow alternative routes, especially around Christmas and New Year.",
-      "category": "unrest",
-      "country": "United Kingdom",
-      "lat": 53.48,
-      "lon": -2.24,
-      "place": "Northern England and Scotland (TransPennine Express network)",
-      "severity": 1,
-      "source": "RusTourismNews",
-      "source_url": "https://www.rustourismnews.com/2026/12/23/transpennine-express-christmas-strikes-to-disrupt-trains-on-three-more-days/",
-      "started": "2026-12-09",
-      "summary": "RMT conductors at TransPennine Express struck on 20 December and have three more strike days: 24, 27 and 31 December. The operator runs no scheduled trains on Christmas Day or Boxing Day, and the strike-day timetable had not been published when the article appeared. Tickets for strike dates are valid on TPE trains until 5 January 2027.",
-      "title": "UK: TransPennine Express conductors' strikes on 24, 27 and 31 December",
-      "updated": "2026-12-23"
+      "updated": "2026-12-30"
     },
     {
       "id": "ukraine-war",
@@ -379,12 +331,12 @@
       "lon": 30.52,
       "place": "Kyiv, Kharkiv, Zaporizhzhia, Poltava region and nationwide",
       "severity": 3,
-      "source": "Institute for the Study of War / Critical Threats",
-      "source_url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-27-2026",
+      "source": "UN OCHA via Defcon Level",
+      "source_url": "https://www.defconlevel.com/alert/2026-12-30-un-nearly-1-000-displaced-in-sudan-s-gedaref-state-over-a-dozen-civilians-killed-in-ukraine-authorities-say",
       "started": "2022-02-24",
-      "summary": "Russia launched 229 drones overnight on 26-27 December and 161 more during the day on 27 December, per ISW. Zelensky said Russia fired more than 1,750 drones, nearly 1,000 glide bombs and 87 missiles in the week of 21-27 December. Ukraine reportedly struck a plant in Bryansk Oblast and air bases in southern Russia on 27 December, and a Russian drone crashed in northwestern Moldova. Claims on both sides are unverified.",
+      "summary": "Russian missile and drone raids hit Ukrainian energy sites and cities on 29-30 December, killing more than a dozen civilians and injuring over 80 per authorities cited by UN OCHA; Zaporizhzhia was hardest hit (at least 5 dead, a student dormitory struck) and many families lost power. A 48-hour US-brokered New Year truce was due to start late on 30 December, with a further Orthodox Christmas truce planned for 7 January; prisoner exchanges were also reported.",
       "title": "Russia-Ukraine war: heavy drone and missile strikes continue through holiday truces",
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     {
       "id": "us-storms-new-england-floods",
